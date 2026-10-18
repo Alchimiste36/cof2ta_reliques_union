@@ -1,0 +1,119 @@
+folder: JB8Cj2PaJXDXQq8t
+name: Epée à deux mains affutée +1
+type: equipment
+img: >-
+  modules/cof2ta_reliques_union/assets/ru_objets/armes/glanae_epee_deux_mains_affutee_1.webp
+system:
+  description: >-
+    <p>Cette grande épée est puissante et menaçante. Elle possède toutes les
+    décorations typiques du clan des Walkers et celle-ci a été gravée de runes
+    rustiques mais tout à fait fonctionnelles.</p><p>L'épée donne un
+    <strong>bonus de +1 en Attaque et aux DM</strong>. Sa plage de critique est
+    <strong>augmentée de 1 et la lame inflige +1d4° DM en cas de
+    critique</strong>.</p><p><strong>L'épée à deux mains</strong> est une arme
+    blanche à double tranchant (se distingue ainsi du sabre) constituée des
+    parties habituelles de l'épée européenne médiévale : pommeau, fusée, garde,
+    lame montée sur soie.</p>
+  source: ''
+  origin: Livre du Joueur p.157
+  slug: epee-a-deux-mains
+  tags: []
+  subtype: weapon
+  martialCategory: greatSword
+  damagetype: slashing
+  quantity:
+    current: 1
+    max: 1
+    destroyIfEmpty: false
+  charges:
+    current: null
+    max: null
+    destroyIfEmpty: false
+  weight:
+    value: 2
+    unit: kg
+  price:
+    value: 900
+    unit: pa
+  rarity: exotic
+  equipped: false
+  properties:
+    equipable: true
+    reloadable: false
+    stackable: false
+  usage:
+    oneHand: false
+    twoHand: true
+  actions:
+    - source: Compendium.cof2-base.cof-2-base-items.Item.qw0iiCxryvW1S9ir
+      indice: 0
+      label: ''
+      chatFlavor: ''
+      img: icons/svg/d20-highlight.svg
+      type: melee
+      actionType: a
+      properties:
+        activable: true
+        temporary: false
+        noChargesUsed: false
+        visible: false
+        enabled: false
+        noManaCost: false
+      conditions:
+        - predicate: isEquipped
+      resolvers:
+        - type: attack
+          bonusDiceAdd: false
+          malusDiceAdd: false
+          skill:
+            formula: '@atc +2'
+            crit: ''
+            difficulty: '@cible.def'
+          dmg:
+            formula: 2d6 + @for +2
+          target:
+            type: single
+            number: '0'
+            scope: all
+          hasAttackSuccessThreshold: false
+          additionalEffect:
+            active: false
+            applyOn: success
+            statuses: []
+            duration: '0'
+            unit: round
+          halfDmgOnSave: true
+      modifiers: []
+  range:
+    unit: ''
+    value: null
+    base: 0
+    ability: null
+    details: null
+    min: null
+    max: null
+    bonuses:
+      sheet: 0
+      effects: 0
+  gmNotes: >-
+    <p><strong>Cité de Glarnae'Reth :</strong> équipement de
+    <strong>Tchanar</strong></p>
+  container: null
+effects: []
+flags: {}
+_stats:
+  coreVersion: '14.368'
+  systemId: co2
+  systemVersion: 2.3.12
+  createdTime: 1790941337315
+  modifiedTime: 1790941522661
+  lastModifiedBy: MdLP35I2yaa8z7GV
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+ownership:
+  default: 0
+  MdLP35I2yaa8z7GV: 3
+_id: 3Ooao8dmiSeIQByw
+sort: 0
+_key: '!items!3Ooao8dmiSeIQByw'

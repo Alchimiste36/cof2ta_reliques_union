@@ -1,0 +1,153 @@
+name: Gants du Frappeur
+type: equipment
+img: >-
+  modules/cof2ta_reliques_union/assets/ru_objets/vetements/hisp_gant_frappeur.webp
+_id: Y9kJckXkxyqH1kB4
+system:
+  description: "<p>Cette parie de gants est une arme redoutable pour une Peau Verte adepte de mandalles dans les gencives. C'est une arme de Tradition Peau Verte.</p><p>Les gants obtroient un <strong>bonus de +3 en Attaque et aux DM ainsi que +1d6 DM d'électricté supplémentaire.</strong></p><h4>Pouvoirs d'Arme Traditionnelle peau verte:\_</h4><p><span style=\"text-decoration:underline\"><strong><span style=\"text-decoration:underline\">Frappe massive (L - 2 PM) :</span></strong></span> l'utilisateur réalise une seule et unique attaque dans laquelle il met toute sa force. <strong>Cette attaque cible toutes les cibles ennemies ou amies autour de lui</strong> avec un seul test d'attaque comparé à chaque DEF. En cas de réussite, les cibles sont <em><strong>Étourdie</strong></em> 1 round.</p>"
+  source: ''
+  origin: ''
+  slug: ''
+  gmNotes: ''
+  subtype: weapon
+  tags: []
+  martialCategory: unarmed
+  damagetype: impact
+  quantity:
+    current: 1
+    destroyIfEmpty: false
+  charges:
+    destroyIfEmpty: false
+  weight:
+    value: 0
+    unit: kg
+  price:
+    value: 8500
+    unit: pa
+  rarity: veryRare
+  equipped: false
+  container: null
+  properties:
+    equipable: true
+    reloadable: false
+    stackable: false
+  usage:
+    oneHand: true
+    twoHand: false
+  range:
+    value: null
+    unit: ''
+    base: 0
+    ability: null
+    details: null
+    min: null
+    max: null
+    bonuses:
+      sheet: 0
+      effects: 0
+  actions:
+    - source: Item.Y9kJckXkxyqH1kB4
+      indice: 0
+      label: ''
+      chatFlavor: ''
+      img: icons/svg/d20-highlight.svg
+      type: melee
+      actionType: a
+      properties:
+        activable: true
+        temporary: false
+        noChargesUsed: false
+        visible: false
+        enabled: false
+        noManaCost: false
+      conditions:
+        - predicate: isEquipped
+      resolvers:
+        - type: attack
+          bonusDiceAdd: false
+          malusDiceAdd: false
+          skill:
+            formula: '@atc +3'
+            crit: ''
+            difficulty: '@cible.def'
+          dmg:
+            formula: '@rang[1d6,1d6,1d8,1d8,1d10] +@for +3'
+          target:
+            type: single
+            scope: all
+            number: '0'
+          hasAttackSuccessThreshold: false
+          additionalEffect:
+            active: true
+            applyOn: success
+            formulaType: damage
+            formula: 1d6
+            elementType: lightning
+            statuses: []
+            unit: instant
+            duration: '0'
+          halfDmgOnSave: true
+      modifiers: []
+    - source: Item.Y9kJckXkxyqH1kB4
+      indice: 1
+      label: Frappe Massive (2 PM)
+      chatFlavor: ''
+      img: icons/svg/d20-highlight.svg
+      type: melee
+      actionType: l
+      properties:
+        activable: true
+        temporary: false
+        noChargesUsed: false
+        visible: false
+        enabled: false
+        noManaCost: false
+      conditions:
+        - predicate: isEquipped
+      resolvers:
+        - type: attack
+          bonusDiceAdd: false
+          malusDiceAdd: false
+          skill:
+            formula: '@atc +3'
+            crit: ''
+            difficulty: '@cible.def'
+          dmg:
+            formula: '@rang[1d6,1d6,1d8,1d8,1d10] +@for +3'
+          target:
+            type: multiple
+            number: '8'
+            scope: all
+          hasAttackSuccessThreshold: false
+          additionalEffect:
+            active: true
+            applyOn: success
+            formulaType: damage
+            formula: 1d6
+            elementType: lightning
+            statuses:
+              - stun
+            duration: '1'
+            unit: round
+          halfDmgOnSave: true
+      modifiers: []
+  defense: null
+  magicalDefense: null
+effects: []
+folder: vQMiuQFDedz8j3rS
+ownership:
+  default: 0
+  MdLP35I2yaa8z7GV: 3
+flags: {}
+_stats:
+  coreVersion: '14.368'
+  systemId: co2
+  systemVersion: 2.3.12
+  createdTime: 1792017308232
+  modifiedTime: 1792107863666
+  lastModifiedBy: MdLP35I2yaa8z7GV
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+sort: 400000
+_key: '!items!Y9kJckXkxyqH1kB4'

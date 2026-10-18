@@ -1,0 +1,441 @@
+name: Shakk - Kila
+type: encounter
+img: >-
+  modules/cof2ta_reliques_union/assets/ru_acteurs/glanae_reth/captifs/orc_shakk_kila.webp
+system:
+  abilities:
+    agi:
+      superior: false
+      base: 1
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    con:
+      superior: true
+      base: 1
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    for:
+      superior: false
+      base: 1
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    per:
+      superior: true
+      base: 2
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    cha:
+      superior: false
+      base: -2
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    int:
+      superior: false
+      base: -3
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    vol:
+      superior: false
+      base: 0
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+  currentEffects: []
+  attributes:
+    movement:
+      base: 10
+      unit: m
+      bonuses:
+        sheet: 0
+        effects: 0
+      ability: null
+      details: null
+      min: null
+      max: null
+    nc: 0
+    hp:
+      base: 20
+      value: 24
+      temp: null
+      max: 0
+      tempmax: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: '@master.niv *4'
+    tempDm: 0
+  combat:
+    init:
+      base: 13
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    def:
+      base: 14
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    dr:
+      base: 0
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    crit:
+      base: 0
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    melee:
+      base: 0
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: '@master.atm'
+    ranged:
+      base: 0
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    magic:
+      base: 0
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+  magic: 0
+  pasteData: ''
+  details:
+    category: living
+    size: medium
+    description:
+      private: ''
+      public: ''
+    notes:
+      private: ''
+      public: "<p>Kila est une vieille louve des cimes. Elle est la compagne animale de @UUID[Compendium.cof2ta_reliques_union.reliquesunion-acteurs.Actor.Szuju7qLJtOlNKdx]{Shakk} depuis toujours et elle aime vieillir à ses côtés. Elle a perdu un oeil lors d'une attaque d'ogre mais elle n'a rien perdu de ses talents pour la chasse et la surveillance.</p><p>Kila est gentille et affectueuse avec la plupart des huumanoïdes qui rencontres Shakk mais mieux vaut ne pas s'en prendre au vieil orc sinon elle attaquera la gorge directement.</p><p>Lorsque le druide orc rencontra\_@UUID[Compendium.cof2ta_reliques_union.reliquesunion-acteurs.Actor.jE6hmJ51cziqY5iQ]{Gio}, Kila sut instinctivement qu'ils formeraient un superbe trio. Kila vit depuis l'emprisonnement de Shakk dans les alentours de la cité malsaine et elle attend le signale de Gio pour entrer et venir secourir son ami.</p>"
+    languages: []
+    properties: "<ul><li><p>PV : [<strong>niveau du PJ x 4</strong>]</p></li><li><p>Attaque\_au contact = [<strong>niveau du PJ</strong>] -&gt; DM <strong>1d6+1</strong>,</p></li></ul>"
+  wealth:
+    gp:
+      value: 0
+    sp:
+      value: 0
+    cp:
+      value: 0
+  companion:
+    isCompanion: true
+    master: >-
+      Compendium.cof2ta_reliques_union.reliquesunion-acteurs.Actor.snhVVHO7fbkwPz25
+    rank: 3
+prototypeToken:
+  name: Kila
+  displayName: 20
+  actorLink: false
+  width: 0.5
+  height: 0.5
+  texture:
+    src: >-
+      modules/cof2ta_reliques_union/assets/ru_acteurs/glanae_reth/captifs/orc_shakk_kila_token.webp
+    anchorX: 0.5
+    anchorY: 0.5
+    fit: contain
+    scaleX: 1
+    scaleY: 1
+    tint: '#ffffff'
+    alphaThreshold: 0.75
+  lockRotation: true
+  rotation: 0
+  alpha: 1
+  disposition: -1
+  displayBars: 20
+  bar1:
+    attribute: attributes.hp
+  bar2:
+    attribute: null
+  light:
+    negative: false
+    priority: 0
+    alpha: 0.5
+    angle: 360
+    bright: 0
+    color: null
+    coloration: 1
+    dim: 0
+    attenuation: 0.5
+    luminosity: 0.5
+    saturation: 0
+    contrast: 0
+    shadows: 0
+    animation:
+      type: null
+      speed: 5
+      intensity: 5
+      reverse: false
+    darkness:
+      min: 0
+      max: 1
+  sight:
+    enabled: true
+    range: 0
+    angle: 360
+    visionMode: basic
+    color: null
+    attenuation: 0.1
+    brightness: 0
+    saturation: 0
+    contrast: 0
+  detectionModes: {}
+  occludable:
+    radius: 0
+  ring:
+    enabled: false
+    colors:
+      ring: null
+      background: null
+    effects: 0
+    subject:
+      scale: 1
+      texture: null
+  turnMarker:
+    mode: 1
+    animation: null
+    src: null
+    disposition: false
+  movementAction: null
+  flags: {}
+  randomImg: false
+  appendNumber: false
+  prependAdjective: false
+  depth: 1
+items:
+  - type: attack
+    system:
+      subtype: melee
+      learned: true
+      description: ''
+      source: ''
+      origin: Livre du Joueur p.130
+      slug: ''
+      charges: {}
+      properties:
+        spell: false
+        reloadable: false
+      range:
+        value: null
+        unit: ''
+        base: 0
+        ability: null
+        details: null
+        min: null
+        max: null
+        bonuses:
+          sheet: 0
+          effects: 0
+      actions:
+        - source: Actor.DGfkn8u8ncw32lok.Item.ULqyAca67neZ2hF9
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: melee
+          actionType: none
+          properties:
+            activable: true
+            temporary: false
+            noChargesUsed: false
+            visible: false
+            enabled: false
+            noManaCost: false
+          conditions:
+            - predicate: isOwned
+          resolvers:
+            - type: attack
+              bonusDiceAdd: false
+              malusDiceAdd: false
+              skill:
+                formula: '@atc'
+                crit: ''
+                difficulty: '@cible.def'
+              dmg:
+                formula: 1d6 +@for +@companion.rank
+              target:
+                type: single
+                scope: all
+                number: '0'
+              hasAttackSuccessThreshold: false
+              additionalEffect:
+                active: false
+                applyOn: success
+                statuses: []
+                duration: '0'
+                unit: round
+              halfDmgOnSave: true
+          modifiers: []
+      gmNotes: ''
+    name: Attaque du loup
+    img: icons/commodities/claws/claw-brown-black.webp
+    _id: ULqyAca67neZ2hF9
+    effects: []
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      createdTime: 1790892506686
+      modifiedTime: 1790892779964
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    ownership:
+      default: 0
+    _key: '!actors.items!Szuju7qLJtOlNKdx.ULqyAca67neZ2hF9'
+  - type: capacity
+    system:
+      learned: true
+      description: "<p>Lorsque Shakk équipe son plastron de prédateur, ses compagnons animales\_<strong>gagnent +3 en DEF.</strong></p>"
+      source: ''
+      origin: ''
+      slug: ''
+      gmNotes: ''
+      inGame: ''
+      subtype: ''
+      actionType: none
+      rank: 0
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: null
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: >-
+            Compendium.cof2ta_reliques_union.reliquesunion-acteurs.Actor.Szuju7qLJtOlNKdx.Item.x8g81ih7X1hYIR0z
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: true
+            temporary: true
+            noChargesUsed: false
+            visible: false
+            enabled: false
+            noManaCost: false
+          conditions:
+            - predicate: isOwned
+          modifiers:
+            - type: capacity
+              source: >-
+                Compendium.cof2ta_reliques_union.reliquesunion-acteurs.Actor.Szuju7qLJtOlNKdx.Item.x8g81ih7X1hYIR0z
+              subtype: combat
+              target: def
+              value: '3'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+    name: Plastron du prédateur
+    img: >-
+      modules/cof2ta_reliques_union/assets/ru_objets/armures/glanae_plastron_predateur.webp
+    _id: x8g81ih7X1hYIR0z
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790893993570
+      modifiedTime: 1790894004253
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: >-
+        Compendium.cof2ta_reliques_union.reliquesunion-acteurs.Actor.jE6hmJ51cziqY5iQ.Item.363kllnWynG1Etvt
+      duplicateSource: null
+      exportSource: null
+    _key: '!actors.items!Szuju7qLJtOlNKdx.x8g81ih7X1hYIR0z'
+effects: []
+folder: WTbka3SMgKItVqYw
+flags: {}
+_stats:
+  coreVersion: '14.368'
+  systemId: co2
+  systemVersion: 2.3.12
+  createdTime: 1790892506686
+  modifiedTime: 1790941551910
+  lastModifiedBy: MdLP35I2yaa8z7GV
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_id: Szuju7qLJtOlNKdx
+ownership:
+  default: 0
+  oByx0z6HY26hEziz: 3
+  MdLP35I2yaa8z7GV: 3
+sort: 700000
+_key: '!actors!Szuju7qLJtOlNKdx'

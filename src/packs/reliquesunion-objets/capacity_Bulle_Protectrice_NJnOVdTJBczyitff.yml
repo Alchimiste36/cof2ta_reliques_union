@@ -1,0 +1,103 @@
+folder: xETnONqwpdD2pn42
+name: Bulle Protectrice
+type: capacity
+img: icons/magic/defensive/barrier-shield-dome-blue-purple.webp
+_id: NJnOVdTJBczyitff
+system:
+  description: "<p><strong>L'utilisateur est totalement immobile</strong> en tenant le Sceptre Arcanique devant lui. Il\_<strong>ne peut plus être touché par les attaques normales</strong>.</p><p>S'il reçoit une attaque magique (ciblée ou de zone),\_il doit réussir un test de PER difficulté 10 pour ne subir aucune DM ni effet du sort. S'il échoue le test, il subit les DM et les effets du sort normalement.</p>"
+  source: ''
+  origin: ''
+  slug: ''
+  gmNotes: <p>Pouvoir du Sceptre Arcanique</p>
+  inGame: ''
+  subtype: ''
+  actionType: l
+  learned: false
+  rank: 0
+  frequency: none
+  charges: {}
+  properties:
+    spell: true
+  path: null
+  cost: 0
+  manaCost: 3
+  actions:
+    - source: >-
+        Compendium.cof2ta_reliques_union.reliquesunion-objets.Item.NJnOVdTJBczyitff
+      indice: 0
+      label: Sauvegarde contre sorts
+      chatFlavor: ''
+      img: icons/svg/d20-highlight.svg
+      type: spell
+      actionType: none
+      properties:
+        activable: true
+        temporary: false
+        noChargesUsed: false
+        noManaCost: false
+        visible: false
+        enabled: false
+      conditions:
+        - predicate: isLinkedActionActivated
+          object: '1'
+      resolvers:
+        - type: save
+          saveAbility: per
+          saveDifficulty: '10'
+          dmg:
+            formula: ''
+          halfDmgOnSave: false
+          target:
+            type: self
+            number: '0'
+            scope: all
+          additionalEffect:
+            active: false
+            applyOn: success
+            statuses: []
+            duration: '0'
+            unit: round
+          bonusDiceAdd: false
+          malusDiceAdd: false
+          skill: {}
+          hasAttackSuccessThreshold: false
+      modifiers: []
+    - source: >-
+        Compendium.cof2ta_reliques_union.reliquesunion-objets.Item.NJnOVdTJBczyitff
+      indice: 1
+      label: Activation du sort
+      chatFlavor: ''
+      img: icons/svg/d20-highlight.svg
+      type: spell
+      actionType: none
+      properties:
+        activable: true
+        temporary: true
+        noChargesUsed: false
+        noManaCost: false
+        visible: false
+        enabled: false
+      conditions:
+        - predicate: isLearned
+      modifiers: []
+      resolvers: []
+  allowLinkedCapacity: false
+  linkedCapacity: null
+  parentCapacity: null
+effects: []
+sort: 0
+ownership:
+  default: 0
+  MdLP35I2yaa8z7GV: 3
+flags: {}
+_stats:
+  coreVersion: '14.368'
+  systemId: co2
+  systemVersion: 2.3.12
+  createdTime: 1792107197373
+  modifiedTime: 1792107705990
+  lastModifiedBy: MdLP35I2yaa8z7GV
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!NJnOVdTJBczyitff'

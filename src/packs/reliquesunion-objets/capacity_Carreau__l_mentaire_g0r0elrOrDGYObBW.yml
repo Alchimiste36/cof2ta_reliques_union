@@ -1,0 +1,86 @@
+folder: xETnONqwpdD2pn42
+name: Carreau Élémentaire
+type: capacity
+img: icons/magic/fire/projectile-bolt-zigzag-orange.webp
+_id: g0r0elrOrDGYObBW
+system:
+  description: >-
+    <p>Cette attaque magique contre la DEF de la cible <strong>inflige 1d4° +
+    INT DM de feu, de froid, d'électricité ou de son.</strong></p>
+  source: ''
+  origin: ''
+  slug: ''
+  gmNotes: <p>Pouvoir du Sceptre Arcanique</p>
+  inGame: ''
+  subtype: ''
+  actionType: a
+  learned: false
+  rank: 0
+  frequency: none
+  charges: {}
+  properties:
+    spell: true
+  path: null
+  cost: 0
+  manaCost: 1
+  actions:
+    - source: >-
+        Compendium.cof2ta_reliques_union.reliquesunion-objets.Item.g0r0elrOrDGYObBW
+      indice: 0
+      label: ''
+      chatFlavor: ''
+      img: icons/svg/d20-highlight.svg
+      type: magical
+      actionType: none
+      properties:
+        activable: true
+        temporary: false
+        noChargesUsed: false
+        noManaCost: false
+        visible: false
+        enabled: false
+      conditions:
+        - predicate: isLearned
+      resolvers:
+        - type: attack
+          bonusDiceAdd: false
+          malusDiceAdd: false
+          skill:
+            formula: '@atm'
+            crit: ''
+            difficulty: '@cible.def'
+          dmg:
+            formula: 1d4° +@int
+          target:
+            type: single
+            number: '0'
+            scope: all
+          hasAttackSuccessThreshold: false
+          additionalEffect:
+            active: false
+            applyOn: success
+            statuses: []
+            duration: '0'
+            unit: round
+          halfDmgOnSave: true
+      modifiers: []
+  allowLinkedCapacity: false
+  linkedCapacity: null
+  parentCapacity: null
+effects: []
+sort: 0
+ownership:
+  default: 0
+  MdLP35I2yaa8z7GV: 3
+flags: {}
+_stats:
+  coreVersion: '14.368'
+  systemId: co2
+  systemVersion: 2.3.12
+  createdTime: 1792106375725
+  modifiedTime: 1792106508452
+  lastModifiedBy: MdLP35I2yaa8z7GV
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!g0r0elrOrDGYObBW'

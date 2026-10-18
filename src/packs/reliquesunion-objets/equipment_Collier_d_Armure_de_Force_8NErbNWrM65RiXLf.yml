@@ -1,0 +1,86 @@
+folder: vQMiuQFDedz8j3rS
+name: Collier d'Armure de Force
+type: equipment
+img: >-
+  modules/cof2ta_reliques_union/assets/ru_objets/divers/hisp_collier_armure_force.webp
+_id: 8NErbNWrM65RiXLf
+system:
+  description: "<p>Ce pendentif est composé d'une chaine en métal tenant un cercle en métal où l'on voit des dizaines de runes et d'écritures. Une pierre bleutée est installé aucentre du pendentif.</p><p>Lorsque l'on équipe ce pendentif, <strong>le porteur ressent une contrainte sur l'intégralité de son corps</strong> comme s'il était retenu dans un filet. Après quelques secondes, la sensation diminue mais tant qu'il porte le collier d'Armure de Force, il ressent son effet dès qu'il bouge les membres.</p><p>Le Collier d'Armure de Force donne au porteur <strong>un bonus magique de +4 en DEF</strong>.\_Ce bonus est cumulable avec d'autres bonus d'armure sauf les bonus de Force.</p>"
+  source: ''
+  origin: ''
+  slug: ''
+  gmNotes: <p>Objet possédé par <strong>Hisp Galik</strong></p>
+  subtype: misc
+  tags: []
+  martialCategory: paddedClothFur
+  damagetype: ''
+  quantity:
+    current: 1
+    destroyIfEmpty: false
+  charges:
+    destroyIfEmpty: false
+  weight:
+    value: 0
+    unit: kg
+  price:
+    value: 3800
+    unit: pa
+  rarity: rare
+  equipped: false
+  container: null
+  properties:
+    equipable: true
+    reloadable: false
+    stackable: false
+  usage:
+    oneHand: false
+    twoHand: false
+  range: null
+  actions:
+    - source: >-
+        Compendium.cof2ta_reliques_union.reliquesunion-objets.Item.8NErbNWrM65RiXLf
+      indice: 0
+      label: ''
+      chatFlavor: ''
+      img: icons/svg/d20-highlight.svg
+      type: buff
+      actionType: none
+      properties:
+        activable: false
+        temporary: false
+        noChargesUsed: false
+        visible: false
+        enabled: false
+        noManaCost: false
+      conditions:
+        - predicate: isEquipped
+      modifiers:
+        - type: equipment
+          source: >-
+            Compendium.cof2ta_reliques_union.reliquesunion-objets.Item.8NErbNWrM65RiXLf
+          subtype: combat
+          target: def
+          value: '4'
+          apply: self
+          additionalInfos: ''
+          choiceGroup: 0
+      resolvers: []
+  defense: null
+  magicalDefense: null
+effects: []
+sort: 0
+ownership:
+  default: 0
+  MdLP35I2yaa8z7GV: 3
+flags: {}
+_stats:
+  coreVersion: '14.368'
+  systemId: co2
+  systemVersion: 2.3.12
+  createdTime: 1792110081315
+  modifiedTime: 1792110351083
+  lastModifiedBy: MdLP35I2yaa8z7GV
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!8NErbNWrM65RiXLf'

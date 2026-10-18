@@ -1,0 +1,104 @@
+folder: xETnONqwpdD2pn42
+name: Chaine d'éclairs
+type: capacity
+img: icons/magic/lightning/bolt-strike-purple-pink.webp
+_id: 7TCW2kPrOojPOrlI
+system:
+  description: "<p>L'utilisateur <strong>choisi jusqu'à 2x INT cibles qui sont adjacentes les unes des autres</strong>. La première cible doit être à 20m ou moins de l'utilisateur.\_Un éclair jaillit du Sceptre Arcanique vers la première cible.<br>L'utilisateur doit <strong>réussir une Attaque Magique avec un Dé Bonus à l'attaque contre la DEF</strong> pour chaque cible, l'une après l'autre. En cas de réussite, la cible\_<strong>subit 2d4° + INT DM d'électricité</strong>\_et l'éclair part vers la cible suivante.\_Si l'attaque est un échec, l'éclair se dissipe et le sort s'arrête</p>"
+  source: ''
+  origin: ''
+  slug: ''
+  gmNotes: <p>Pouvoir du Sceptre Arcanique</p>
+  inGame: ''
+  subtype: ''
+  actionType: l
+  learned: false
+  rank: 0
+  frequency: none
+  charges: {}
+  properties:
+    spell: true
+  path: null
+  cost: 0
+  manaCost: 4
+  actions:
+    - source: >-
+        Compendium.cof2ta_reliques_union.reliquesunion-objets.Item.7TCW2kPrOojPOrlI
+      indice: 0
+      label: Activation du sort
+      chatFlavor: ''
+      img: icons/svg/d20-highlight.svg
+      type: spell
+      actionType: none
+      properties:
+        activable: true
+        temporary: true
+        noChargesUsed: false
+        noManaCost: false
+        visible: false
+        enabled: false
+      conditions:
+        - predicate: isLearned
+      modifiers: []
+      resolvers: []
+    - source: >-
+        Compendium.cof2ta_reliques_union.reliquesunion-objets.Item.7TCW2kPrOojPOrlI
+      indice: 1
+      label: Éclair
+      chatFlavor: ''
+      img: icons/svg/d20-highlight.svg
+      type: magical
+      actionType: none
+      properties:
+        activable: true
+        temporary: false
+        noChargesUsed: false
+        noManaCost: true
+        visible: false
+        enabled: false
+      conditions:
+        - predicate: isLinkedActionActivated
+          object: '0'
+      resolvers:
+        - type: attack
+          bonusDiceAdd: true
+          malusDiceAdd: false
+          skill:
+            formula: '@atm'
+            crit: ''
+            difficulty: '@cible.def'
+          dmg:
+            formula: 2d4° +@int
+          target:
+            type: single
+            scope: all
+            number: '0'
+          hasAttackSuccessThreshold: false
+          additionalEffect:
+            active: false
+            applyOn: success
+            statuses: []
+            duration: '0'
+            unit: round
+          halfDmgOnSave: true
+      modifiers: []
+  allowLinkedCapacity: false
+  linkedCapacity: null
+  parentCapacity: null
+effects: []
+sort: 0
+ownership:
+  default: 0
+  MdLP35I2yaa8z7GV: 3
+flags: {}
+_stats:
+  coreVersion: '14.368'
+  systemId: co2
+  systemVersion: 2.3.12
+  createdTime: 1792106604979
+  modifiedTime: 1792108078219
+  lastModifiedBy: MdLP35I2yaa8z7GV
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!7TCW2kPrOojPOrlI'

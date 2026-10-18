@@ -1,0 +1,3055 @@
+name: Taddar
+type: character
+img: >-
+  modules/cof2ta_reliques_union/assets/ru_acteurs/glanae_reth/captifs/elfe_teddar.webp
+system:
+  abilities:
+    agi:
+      superior: false
+      base: 3
+      bonuses:
+        sheet: 0
+        effects: 0
+    con:
+      superior: false
+      base: 0
+      bonuses:
+        sheet: 0
+        effects: 0
+    for:
+      superior: false
+      base: 0
+      bonuses:
+        sheet: 0
+        effects: 0
+    per:
+      superior: false
+      base: 2
+      bonuses:
+        sheet: 0
+        effects: 0
+    cha:
+      superior: false
+      base: 1
+      bonuses:
+        sheet: 0
+        effects: 0
+    int:
+      superior: false
+      base: 1
+      bonuses:
+        sheet: 0
+        effects: 0
+    vol:
+      superior: false
+      base: 0
+      bonuses:
+        sheet: 0
+        effects: 0
+  currentEffects: []
+  attributes:
+    movement:
+      base: 10
+      unit: m
+      bonuses:
+        sheet: 0
+        effects: 0
+      ability: null
+      details: null
+      min: null
+      max: null
+    level: 2
+    encumbrance:
+      value: 0
+      encumbered: false
+    hp:
+      base: 12
+      value: 0
+      temp: null
+      max: 0
+      tempmax: null
+      bonuses:
+        sheet: 0
+        effects: 0
+    xp:
+      max: 0
+    recovery:
+      dice: ''
+    tempDm: 0
+  combat:
+    init:
+      base: 12
+      ability: per
+      bonuses:
+        sheet: 0
+        effects: 0
+      details: null
+      unit: null
+      min: null
+      max: null
+    def:
+      base: 13
+      ability: agi
+      bonuses:
+        sheet: 0
+        effects: 0
+      details: null
+      unit: null
+      min: null
+      max: null
+    melee:
+      base: 0
+      ability: for
+      bonuses:
+        sheet: 0
+        effects: 0
+      details: null
+      unit: null
+      min: null
+      max: null
+    ranged:
+      base: 5
+      ability: agi
+      bonuses:
+        sheet: 0
+        effects: 0
+      details: null
+      unit: null
+      min: null
+      max: null
+    magic:
+      base: 3
+      ability: int
+      bonuses:
+        sheet: 0
+        effects: 0
+      details: null
+      unit: null
+      min: null
+      max: null
+    crit:
+      base: 0
+      ability: ''
+      bonuses:
+        sheet: 0
+        effects: 0
+      details: null
+      unit: null
+      min: null
+      max: null
+    dr:
+      base: 0
+      ability: ''
+      bonuses:
+        sheet: 0
+        effects: 0
+      details: null
+      unit: null
+      min: null
+      max: null
+  resources:
+    fortune:
+      base: 6
+      ability: cha
+      bonuses:
+        sheet: 0
+        effects: 0
+      details: null
+      unit: null
+      min: null
+      max: null
+      value: 0
+    recovery:
+      base: 2
+      ability: con
+      bonuses:
+        sheet: 0
+        effects: 0
+      details: null
+      unit: null
+      min: null
+      max: null
+      value: 0
+    mana:
+      base: 2
+      ability: int
+      bonuses:
+        sheet: 0
+        effects: 0
+      details: null
+      unit: null
+      min: null
+      max: null
+      value: 0
+  details:
+    biography:
+      private: <p>Teddar est mort à Glanae'Reth.</p>
+      public: "<p>73 ans - Elfe - Mâle - Captif depuis 6 mois - Mort dans le Temple de Glanae'Reth un jour avant la libération de la cité.</p><p>Taddar est un marin né à Elsémur et à peine adulte. Il voyage, avec l'équipage, sur les mers pour acheter, vendre et découvrir des régions. Ses deux parents son membres de la Vague Hurlante, le bateau de commerce sur lequel il a vécu toute sa jeunesse avec son frère.</p><p>Après un voyage vers Blanche Paix, l'équipage se fait attaquer par des ogres et Taddar et son frère Tarred sont vendud comme esclaves à des orcs. Ils savent que leur parents sont morts et ils arrivent à se libérer des grottes dans lesquelles ils travaillent. Tous ses risques pour tomber quelques jours plus tard dans les filets des elfes exsangues et emprisonnés dans la cité malsaine.\_</p><p>Les deux frères n'en peuvent plus de cette violence et de cette vie de captivité. Taddar, quelques jours avant l'arrivée des Sauveurs de la Dame d'Honneur, bondit de désespoir sur une des soeurs pour essayé de la blesser. Sans succès, il fut emporter loin de Tarred qui n'a plus aucune nouvelle de lui. Taddar subit des tortures horribles et violentes de la part des femelles exsangues. Il meure sous les blessures sur l'une des tables de sacrifice du Temple de Glanae'Reth devant une foule de femelles et de mâles de la cité malsaine.</p>"
+    appearance:
+      private: ''
+      public: ''
+    notes:
+      private: ''
+      public: ''
+    size: medium
+    languages:
+      - ''
+  wealth:
+    gp:
+      value: 0
+    sp:
+      value: 0
+    cp:
+      value: 0
+  oldDistanceView: 0
+  otherCapacitiesPointsSpent: 0
+  companions: []
+prototypeToken:
+  name: Teddar
+  displayName: 20
+  actorLink: true
+  width: 1
+  height: 1
+  texture:
+    src: >-
+      modules/cof2ta_reliques_union/assets/ru_acteurs/glanae_reth/captifs/elfe_teddar_token.webp
+    anchorX: 0.5
+    anchorY: 0.5
+    fit: contain
+    scaleX: 1
+    scaleY: 1
+    tint: '#ffffff'
+    alphaThreshold: 0.75
+  lockRotation: true
+  rotation: 0
+  alpha: 1
+  disposition: 1
+  displayBars: 20
+  bar1:
+    attribute: attributes.hp
+  bar2:
+    attribute: resources.mana
+  light:
+    negative: false
+    priority: 0
+    alpha: 0.5
+    angle: 360
+    bright: 0
+    color: null
+    coloration: 1
+    dim: 0
+    attenuation: 0.5
+    luminosity: 0.5
+    saturation: 0
+    contrast: 0
+    shadows: 0
+    animation:
+      type: null
+      speed: 5
+      intensity: 5
+      reverse: false
+    darkness:
+      min: 0
+      max: 1
+  sight:
+    enabled: true
+    range: 0
+    angle: 360
+    visionMode: basic
+    color: null
+    attenuation: 0.1
+    brightness: 0
+    saturation: 0
+    contrast: 0
+  detectionModes: {}
+  occludable:
+    radius: 0
+  ring:
+    enabled: false
+    colors:
+      ring: null
+      background: null
+    effects: 0
+    subject:
+      scale: 1
+      texture: null
+  turnMarker:
+    mode: 1
+    animation: null
+    src: null
+    disposition: false
+  movementAction: null
+  flags: {}
+  randomImg: false
+  appendNumber: false
+  prependAdjective: false
+  depth: 1
+items:
+  - folder: OBPli02oRaBQq6Ee
+    name: Mains nues
+    type: equipment
+    img: icons/skills/melee/unarmed-punch-fist.webp
+    _id: r4CvrRsK2MCe15sg
+    system:
+      description: >-
+        <p>Dans le cas du combat à mains nues, les DM sont généralement
+        temporaires, sauf pour les moines</p>
+      source: ''
+      origin: Livre du Joueur p.157
+      slug: mains-nues
+      tags:
+        - dmtemporaires
+      subtype: weapon
+      martialCategory: unarmed
+      quantity:
+        current: 1
+        max: 1
+        destroyIfEmpty: false
+      charges:
+        current: null
+        max: null
+        destroyIfEmpty: false
+      weight:
+        value: 0
+        unit: kg
+      price:
+        value: 0
+        unit: ''
+      rarity: common
+      equipped: true
+      properties:
+        equipable: true
+        reloadable: false
+        stackable: false
+      usage:
+        oneHand: false
+        twoHand: false
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.r4CvrRsK2MCe15sg
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: melee
+          actionType: a
+          properties:
+            visible: true
+            enabled: false
+            activable: true
+            temporary: false
+            noManaCost: false
+            noChargesUsed: false
+          conditions:
+            - predicate: isEquipped
+          resolvers:
+            - type: attack
+              bonusDiceAdd: false
+              malusDiceAdd: false
+              skill:
+                formula: '@atc'
+                crit: ''
+                difficulty: '@cible.def'
+              dmg:
+                formula: 1d3 + @for
+              target:
+                type: none
+                number: '0'
+                scope: all
+              additionalEffect:
+                active: false
+                applyOn: success
+                statuses: []
+                duration: '0'
+                unit: round
+              hasAttackSuccessThreshold: false
+              halfDmgOnSave: true
+          modifiers: []
+      damagetype: impact
+      range:
+        unit: ''
+        base: 0
+        ability: null
+        details: null
+        min: null
+        max: null
+        bonuses:
+          sheet: 0
+          effects: 0
+        value: null
+      gmNotes: ''
+      container: null
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866337
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 1600000
+    _key: '!actors.items!DYuAkgWBaVli3qHu.r4CvrRsK2MCe15sg'
+  - folder: QZKWGWu8512Lhphc
+    name: Elfe Bleu
+    type: feature
+    img: >-
+      modules/cof2ta_reliques_union/assets/cof2ta_icones/cof2ta_elfe_bleu_token.webp
+    _id: m1o1tu99fLUqZkIz
+    system:
+      description: "<h2>Les Elfes Bleus</h2><p>Les Elfes bleus sont liés à l’élément primordial de\_l’eau. Ils ont – comme leur nom le suggère – la\_peau teintée d’une couleur azurée. La plupart\_vivent dans des villes portuaires au nord des\_Terres d’Arran, sur des îles au large du Nodrënn\_ou encore à Elsémur, la capitale. Ils sont fiers,\_honnêtes et droits. La plupart des autres ethnies\_les jugent soit respectables soit hautains.</p><p>L’affinité des Bleus avec l’eau est si forte qu’ils\_subissent une sorte de dépression lorsqu’ils en\_sont éloignés trop longtemps. C’est pourquoi\_les cités des Elfes bleus sont toujours des ports,\_maritimes ou fluviaux et richement agrémentées\_de fontaines.</p><p>De nombreuses colonies de pêcheurs et marins\_elfes bleus voguent sur les mers et ne connaissent\_d’autre patrie que leur navire ou leur flotte. Plus\_rustiques et bourrus, ces individus\_ jouissent\_d’un contact privilégié avec les autres peuples\_d’Arran, notamment au détour des comptoirs\_commerciaux.</p><h2>Les Elfes</h2><p>Selon les légendes, les Elfes sont des\_esprits immortels, seconds enfants\_d’Arran venus au monde après les\_dragons et avant les Hommes. Installés partout\_sur les Terres d’Arran, ils vivent en communautés\_relativement fermées. Leur immortalité est un\_don autant qu’une malédiction: elle leur confère\_une sagesse infinie et en même temps les détache\_lentement du sort du monde, les entraînant\_dans une sorte de torpeur.\_</p><p>En dépit de la nature immortelle des individus\_qui les composent, la plupart des grandes\_communautés comptent en leur sein des sages,\_prophètes ou vénérables à la peau flétrie et l’âge\_abyssal. Les rumeurs prétendent que le corps et\_l’âme d’un Elfe sont si\_ intimement liés qu’ils\_sont le reflet l’un de l’autre, ce qui expliquerait\_que certains Elfes fatigués ou las paraîtraient\_bien plus âgés que d’autres.</p><h4>Modificateurs des Elfes</h4><ul><li><p>Atout: <strong>+2 CHA</strong></p></li><li><p>Faiblesse: <strong>-2 FOR</strong></p></li><li><p>Âge de départ à l’aventure : <strong>80 ans et plus</strong></p></li><li><p>Espérance de vie: <strong>théoriquement immortel</strong></p></li><li><p>Taille: <strong>entre 1,65 m et 1,90 m</strong></p></li><li><p>Poids : <strong>entre 50 kg et 80 kg</strong></p></li><li><p>Trait des Elfes : <strong>Lumière des étoiles</strong></p></li><li><p></p></li></ul><p><strong>Noms féminins:</strong> <em>Adoraa, Amarie, Aril’em,\_Bi’leth, Dilya, Eelmyra, Faetris, Fin’nea, Ilimys,\_Ilsewël, Inaëra, Keydi, Li’erin, Mylaelä, Nälaea,\_Nue’leth, Phivaaris, Reywarin, Saëli’hn, Selussa,\_Shaë’len, Sihanien, Teriiani, Tisha, Yes’rieth,\_Yllagwyn, Yn’asel.</em></p><p><strong>Noms masculins:</strong> <em>Arel, Ayen, Carfell, Dae’kalyn, Daemys, Eldaeren, Eld’uin, Elluin, Erolwen,\_Faardan, Faeren, Ianjyr, Iewin, Ilthur, Kerr’yth,\_Khaa’ris, Lathaïen, Liagwyn, Mlartlar, Nael,\_Nar’wen, Nyll, Preswë, Qiro, Rilatar, Tanithil,\_Yelg’wyn, Ylyn, Waera, Wysalei.</em></p>"
+      source: ''
+      origin: Livre du Joueur p.72
+      slug: ''
+      subtype: people
+      modifiers:
+        - type: feature
+          source: Actor.DYuAkgWBaVli3qHu.Item.m1o1tu99fLUqZkIz
+          subtype: ability
+          target: cha
+          value: '2'
+          apply: self
+          additionalInfos: ''
+          choiceGroup: 0
+        - type: feature
+          source: Actor.DYuAkgWBaVli3qHu.Item.m1o1tu99fLUqZkIz
+          subtype: ability
+          target: for
+          value: '-2'
+          apply: self
+          additionalInfos: ''
+          choiceGroup: 0
+      paths:
+        - Actor.DYuAkgWBaVli3qHu.Item.UBUchCtjbfpCn4Bx
+        - Actor.DYuAkgWBaVli3qHu.Item.bFeTvsLg1Ehcl4pg
+      capacities:
+        - Actor.DYuAkgWBaVli3qHu.Item.trqF9SpIsEJFZBA5
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866505
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.m1o1tu99fLUqZkIz'
+  - folder: Gq8P8x8TCY5JkUDj
+    name: Voie du Peuple Elfe
+    type: path
+    img: modules/cof2ta_reliques_union/assets/cof2ta_icones/cof2ta_elfe2.webp
+    _id: UBUchCtjbfpCn4Bx
+    system:
+      description: "<h2>Les Elfes</h2><p>Selon les légendes, les Elfes sont des\_esprits immortels, seconds enfants\_d’Arran venus au monde après les\_dragons et avant les Hommes. Installés partout\_sur les Terres d’Arran, ils vivent en communautés\_relativement fermées. Leur immortalité est un\_don autant qu’une malédiction: elle leur confère\_une sagesse infinie et en même temps les détache\_lentement du sort du monde, les entraînant\_dans une sorte de torpeur.\_</p><p>En dépit de la nature immortelle des individus\_qui les composent, la plupart des grandes\_communautés comptent en leur sein des sages,\_prophètes ou vénérables à la peau flétrie et l’âge\_abyssal. Les rumeurs prétendent que le corps et\_l’âme d’un Elfe sont si\_ intimement liés qu’ils\_sont le reflet l’un de l’autre, ce qui expliquerait\_que certains Elfes fatigués ou las paraîtraient\_bien plus âgés que d’autres.</p><h4>Modificateurs des Elfes</h4><ul><li><p>Atout: <strong>+2 CHA</strong></p></li><li><p>Faiblesse: <strong>-2 FOR</strong></p></li><li><p>Âge de départ à l’aventure : <strong>80 ans et plus</strong></p></li><li><p>Espérance de vie: <strong>théoriquement immortel</strong></p></li><li><p>Taille: <strong>entre 1,65 m et 1,90 m</strong></p></li><li><p>Poids : <strong>entre 50 kg et 80 kg</strong></p></li><li><p>Trait des Elfes : <strong>Lumière des étoiles</strong></p></li><li><p></p></li></ul><p><strong>Noms féminins:</strong> <em>Adoraa, Amarie, Aril’em,\_Bi’leth, Dilya, Eelmyra, Faetris, Fin’nea, Ilimys,\_Ilsewël, Inaëra, Keydi, Li’erin, Mylaelä, Nälaea,\_Nue’leth, Phivaaris, Reywarin, Saëli’hn, Selussa,\_Shaë’len, Sihanien, Teriiani, Tisha, Yes’rieth,\_Yllagwyn, Yn’asel.</em></p><p><strong>Noms masculins:</strong> <em>Arel, Ayen, Carfell, Dae’kalyn, Daemys, Eldaeren, Eld’uin, Elluin, Erolwen,\_Faardan, Faeren, Ianjyr, Iewin, Ilthur, Kerr’yth,\_Khaa’ris, Lathaïen, Liagwyn, Mlartlar, Nael,\_Nar’wen, Nyll, Preswë, Qiro, Rilatar, Tanithil,\_Yelg’wyn, Ylyn, Waera, Wysalei.</em></p>"
+      source: ''
+      origin: Livre du Joueur p.71
+      slug: ''
+      subtype: people
+      capacities:
+        - Actor.DYuAkgWBaVli3qHu.Item.jinLirgUjCwFPXzZ
+        - Actor.DYuAkgWBaVli3qHu.Item.hKhQMCxy8MUmnY8Z
+        - Actor.DYuAkgWBaVli3qHu.Item.XAEo6AIZnTgPBB7h
+        - Actor.DYuAkgWBaVli3qHu.Item.DVbOPTNknI9kgo8e
+        - Actor.DYuAkgWBaVli3qHu.Item.pNprqyXQnuG42Hk9
+      rank: 1
+      maxDefenseArmor: 0
+      pvByLevel: 0
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866533
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.UBUchCtjbfpCn4Bx'
+  - folder: oXin2F69W6OYUCr3
+    name: Grâce elfique
+    type: capacity
+    img: icons/creatures/abilities/cougar-pounce-stalk-black.webp
+    _id: jinLirgUjCwFPXzZ
+    system:
+      description: "<p>Le PJ gagne <strong>+5 à tous les tests de CHA et de\_déplacement silencieux</strong>.</p>"
+      source: ''
+      origin: Livre du Joueur p.71
+      slug: ''
+      inGame: <p>Bonus permanent</p>
+      subtype: ''
+      actionType: none
+      learned: true
+      rank: 1
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.UBUchCtjbfpCn4Bx
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.jinLirgUjCwFPXzZ
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: false
+            temporary: false
+            visible: false
+            enabled: true
+            noManaCost: false
+            noChargesUsed: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.jinLirgUjCwFPXzZ
+              subtype: skill
+              target: agi
+              value: '5'
+              apply: self
+              additionalInfos: Déplacement silencieux
+              choiceGroup: 0
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.jinLirgUjCwFPXzZ
+              subtype: skill
+              target: cha
+              value: '5'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866596
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.jinLirgUjCwFPXzZ'
+  - folder: oXin2F69W6OYUCr3
+    name: Essence magique
+    type: capacity
+    img: icons/magic/defensive/shield-barrier-deflect-teal.webp
+    system:
+      description: "<p>Le PJ est naturellement lié à l’essence du monde.\_</p><p>Il obtient un bonus de <strong>+2 en DEF contre les\_attaques magiques</strong> et à tous les tests destinés à\_résister à la magie.</p><p>Ce bonus passe à <strong>+4 au rang\_4</strong> atteint dans cette voie.</p>"
+      source: ''
+      origin: Livre du Joueur p.71
+      slug: ''
+      inGame: <p>Action activable pour appliquer le bonus de DEF.</p>
+      subtype: ''
+      actionType: none
+      learned: false
+      rank: 2
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.UBUchCtjbfpCn4Bx
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.hKhQMCxy8MUmnY8Z
+          indice: 0
+          label: Résister à la magie
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: true
+            temporary: true
+            visible: false
+            enabled: false
+            noManaCost: false
+            noChargesUsed: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.hKhQMCxy8MUmnY8Z
+              subtype: combat
+              target: def
+              value: '@rang[0,2,2,4,4]'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866655
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: hKhQMCxy8MUmnY8Z
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.hKhQMCxy8MUmnY8Z'
+  - folder: oXin2F69W6OYUCr3
+    name: Maîtrise des armes elfiques
+    type: capacity
+    img: icons/weapons/bows/shortbow-recurve-yellow.webp
+    system:
+      description: "<p>Le PJ a appris à manier l’artisanat raffiné de\_son peuple. Il peut porter et utiliser armes et\_armures de la tradition elfique, pour lesquels il\_possède la formation martiale. Voir à ce sujet la\_marge <em><strong>Armes et armures traditionnelles.</strong></em></p><blockquote><h4><em><strong>Armes et armures\_traditionnelles</strong></em></h4><p><em>Les objets issus du savoirfaire d’une tradition\_ethnique constituent un\_ensemble de techniques\_de tissage, de confection\_et de forge transmis de\_génération en génération\_entre les artisans des\_différents peuples d’Arran.\_</em></p><p><em>Au final, ces objets\_dépassent le strict cadre\_de l’artisanat. Les objets\_créés en respectant ces\_processus renferment\_des pouvoirs étranges et\_puissants. Ils nécessitent\_un apprentissage long\_pour les maîtriser.\_ Les voies de peuple\_ouvrent toutes au rang\_3 à la maîtrise\_d’une tradition.\_En tant que joueur,\_le moment venu et\_en accord avec votre\_MJ, vous aurez accès\_à certaines de ces\_informations, décrites\_au chapitre «Objets de\_traditions et de légendes»\_du Livre du meneur.</em></p></blockquote>"
+      source: ''
+      origin: Livre du Joueur p.71
+      slug: ''
+      inGame: <p>Pas d'action automatique.</p>
+      subtype: ''
+      actionType: none
+      learned: false
+      rank: 3
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.GGxt8ieP5tY4uBIn.Item.UBUchCtjbfpCn4Bx
+      cost: -1
+      manaCost: -1
+      actions: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866256
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: XAEo6AIZnTgPBB7h
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.XAEo6AIZnTgPBB7h'
+  - folder: oXin2F69W6OYUCr3
+    name: Empathie elfique
+    type: capacity
+    img: icons/magic/life/heart-hand-gold-green.webp
+    system:
+      description: "<p>Le PJ connaît instinctivement la direction à suivre pour retrouver les personnes qui lui sont\_chères et intimes, quelle que soit la distance qui\_les sépare.</p><p>De plus, il ressent, comme une forme\_de pressentiment, leur état de santé physique\_et psychologique. </p><p>Enfin, il perçoit également si\_un danger les guette.</p>"
+      source: ''
+      origin: Livre du Joueur p.71
+      slug: ''
+      inGame: <p>Pas d'action automatique.</p>
+      subtype: ''
+      actionType: none
+      learned: false
+      rank: 4
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.GGxt8ieP5tY4uBIn.Item.UBUchCtjbfpCn4Bx
+      cost: -1
+      manaCost: -1
+      actions: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866256
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: DVbOPTNknI9kgo8e
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.DVbOPTNknI9kgo8e'
+  - folder: oXin2F69W6OYUCr3
+    name: Immortalité
+    type: capacity
+    img: icons/magic/life/ankh-gold-blue.webp
+    system:
+      description: "<p>Le PJ augmente sa valeur de <strong>CON de +2</strong> et ses blessures guérissent plus vite.</p><p>Lorsqu’il dépense\_1 PR, il regagne <strong>[2 x DV + niv + Mod. CON]</strong>.</p>"
+      source: ''
+      origin: Livre du Joueur p.71
+      slug: ''
+      inGame: >-
+        <ul><li><p>Bonus permanent en CON.</p></li><li><p>La gestion de guérison
+        lors de la dépense de PR est à gérer manuellement.</p></li></ul>
+      subtype: ''
+      actionType: none
+      learned: false
+      rank: 5
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.UBUchCtjbfpCn4Bx
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.pNprqyXQnuG42Hk9
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: false
+            temporary: false
+            visible: false
+            enabled: false
+            noManaCost: false
+            noChargesUsed: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.pNprqyXQnuG42Hk9
+              subtype: ability
+              target: con
+              value: '2'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866708
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: pNprqyXQnuG42Hk9
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.pNprqyXQnuG42Hk9'
+  - folder: Gq8P8x8TCY5JkUDj
+    name: Voie Culturelle des Elfes Bleus
+    type: path
+    img: modules/cof2ta_reliques_union/assets/cof2ta_icones/cof2ta_elfe_bleu2.webp
+    _id: bFeTvsLg1Ehcl4pg
+    system:
+      description: "<h2>Les Elfes Bleus</h2><p>Les Elfes bleus sont liés à l’élément primordial de\_l’eau. Ils ont – comme leur nom le suggère – la\_peau teintée d’une couleur azurée. La plupart\_vivent dans des villes portuaires au nord des\_Terres d’Arran, sur des îles au large du Nodrënn\_ou encore à Elsémur, la capitale. Ils sont fiers,\_honnêtes et droits. La plupart des autres ethnies\_les jugent soit respectables soit hautains.</p><p>L’affinité des Bleus avec l’eau est si forte qu’ils\_subissent une sorte de dépression lorsqu’ils en\_sont éloignés trop longtemps. C’est pourquoi\_les cités des Elfes bleus sont toujours des ports,\_maritimes ou fluviaux et richement agrémentées\_de fontaines.</p><p>De nombreuses colonies de pêcheurs et marins\_elfes bleus voguent sur les mers et ne connaissent\_d’autre patrie que leur navire ou leur flotte. Plus\_rustiques et bourrus, ces individus\_ jouissent\_d’un contact privilégié avec les autres peuples\_d’Arran, notamment au détour des comptoirs\_commerciaux.</p>"
+      source: ''
+      origin: Livre du Joueur p.72
+      slug: ''
+      subtype: people
+      capacities:
+        - Actor.DYuAkgWBaVli3qHu.Item.wgwT1mBMQUls3fuS
+        - Actor.DYuAkgWBaVli3qHu.Item.wUZCMorKgXFlhGT0
+        - Actor.DYuAkgWBaVli3qHu.Item.HJTOnFs9V28ywYkP
+        - Actor.DYuAkgWBaVli3qHu.Item.bP0dGKRPVsgA3nTD
+        - Actor.DYuAkgWBaVli3qHu.Item.FLu1lgQWmup2Pm4z
+      rank: 2
+      maxDefenseArmor: 0
+      pvByLevel: 0
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866750
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.bFeTvsLg1Ehcl4pg'
+  - folder: vQoWzuBnXuSDEFsB
+    name: Équilibre parfait
+    type: capacity
+    img: icons/tools/hand/scale-balances-merchant-brown.webp
+    _id: wgwT1mBMQUls3fuS
+    system:
+      description: "<p>Habitué aux fluctuations des vagues, le PJ a\_acquis une coordination hors du commun. <strong>Se\_relever constitue pour lui une action gratuite</strong> et il\_bénéficie d’un <strong>bonus de +5 aux tests d’équilibre</strong>.</p>"
+      source: ''
+      origin: Livre du Joueur p.72
+      slug: ''
+      inGame: <p>Bonus permanent aux jets de compétence AGI.</p>
+      subtype: ''
+      actionType: none
+      learned: true
+      rank: 1
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.bFeTvsLg1Ehcl4pg
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.wgwT1mBMQUls3fuS
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: false
+            temporary: false
+            visible: false
+            enabled: true
+            noManaCost: false
+            noChargesUsed: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.wgwT1mBMQUls3fuS
+              subtype: skill
+              target: agi
+              value: '5'
+              apply: self
+              additionalInfos: Équilibre
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866806
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.wgwT1mBMQUls3fuS'
+  - folder: vQoWzuBnXuSDEFsB
+    name: Natif d’Elsémur
+    type: capacity
+    img: icons/environment/settlement/gazebo.webp
+    system:
+      description: "<p>Le PJ choisit une caste, <strong>religieuse ou guerrière</strong>. </p><p>Traditionnellement, les individus féminins\_choisissent la première, les individus masculins\_la seconde mais la nouvelle génération fait fi de\_ces conventions.\_Le choix est donc totalement\_ouvert. </p><p>Il gagne alors une <strong>capacité de rang 1 ou 2\_de la</strong> <strong>voie de la divination</strong> ou <strong>voie du mysticisme</strong>\_pour la caste religieuse ou une capacité de rang\_1 ou 2 de la <strong>voie de la guerre</strong> ou <strong>voie du combat\_à deux armes</strong> pour la caste guerrière. </p><p>Au rang\_4 de cette voie culturelle, il gagne <strong>une capacité\_supplémentaire de rang 1 ou 2 de sa caste</strong> (voie\_de la\_ divination ou voie du mysticisme, voie\_de la guerre ou voie du combat à deux armes).</p>"
+      source: ''
+      origin: Livre du Joueur p.72
+      slug: ''
+      inGame: >-
+        <p>Lors de l'apprentissage, cette capacité donne droit à une capacité
+        liée. Glissez-déposez la capacité choisie sous cette capacité.</p>
+      subtype: ''
+      actionType: none
+      learned: true
+      rank: 2
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.GGxt8ieP5tY4uBIn.Item.bFeTvsLg1Ehcl4pg
+      cost: -1
+      manaCost: -1
+      actions: []
+      allowLinkedCapacity: true
+      linkedCapacity: Actor.GGxt8ieP5tY4uBIn.Item.mkOQD1OZt7ks8Enj
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866256
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: wUZCMorKgXFlhGT0
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.wUZCMorKgXFlhGT0'
+  - folder: vQoWzuBnXuSDEFsB
+    name: Imperturbable
+    type: capacity
+    img: icons/magic/control/silhouette-aura-energy.webp
+    system:
+      description: "<p>Le PJ gagne un <strong>bonus de +5 aux tests visant\_à résister aux effets mentaux</strong> (tels que la peur,\_l’intimidation ou les sorts d’envoûtement).</p><p>De\_plus, il gagne <strong>un bonus de +3 en Initiative</strong>.</p>"
+      source: ''
+      origin: Livre du Joueur p.72
+      slug: ''
+      inGame: >-
+        <p>Bonus permanent aux jets de compétence de CHA.</p><p>Bonus permanent
+        en Initiative.</p><p>La deuxième action est activable pour résister aux
+        attaques magiques mentales.</p>
+      subtype: ''
+      actionType: none
+      learned: false
+      rank: 3
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.bFeTvsLg1Ehcl4pg
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.HJTOnFs9V28ywYkP
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: false
+            temporary: false
+            visible: false
+            enabled: false
+            noManaCost: false
+            noChargesUsed: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.HJTOnFs9V28ywYkP
+              subtype: skill
+              target: cha
+              value: '5'
+              apply: self
+              additionalInfos: Résister aux effets mentaux
+              choiceGroup: 0
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.HJTOnFs9V28ywYkP
+              subtype: combat
+              target: init
+              value: '3'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+          resolvers: []
+        - source: Actor.DYuAkgWBaVli3qHu.Item.HJTOnFs9V28ywYkP
+          indice: 1
+          label: Résister aux attaques mentales
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: true
+            temporary: true
+            visible: false
+            enabled: false
+            noManaCost: false
+            noChargesUsed: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.HJTOnFs9V28ywYkP
+              subtype: combat
+              target: magic
+              value: '5'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866858
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: HJTOnFs9V28ywYkP
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.HJTOnFs9V28ywYkP'
+  - folder: vQoWzuBnXuSDEFsB
+    name: Les enseignements de l’eau
+    type: capacity
+    img: icons/magic/water/wave-water-blue.webp
+    system:
+      description: "<p>Le PJ peut <strong>retenir sa respiration sous l’eau\_pendant 15 minutes</strong>. </p><p>De plus, <strong>au plus profond\_des océans</strong>, il n’a pas besoin de la lumière du\_soleil pour se guider. Il peut aussi supporter\_les températures glaciales et la pression sans\_problème.</p>"
+      source: ''
+      origin: Livre du Joueur p.72
+      slug: ''
+      inGame: >-
+        <p>Pas d'action automatique pour cette capacité.</p><p>Lors de
+        l'apprentissage, cette capacité donne droit à une capacité liée pour
+        l'effet de la capacité de rang 2 @UUID[Item.4PAGoMET6NdRhiWS]{Natif
+        d’Elsémur}. Glissez-déposez la capacité choisie sous cette capacité.</p>
+      subtype: ''
+      actionType: none
+      learned: false
+      rank: 4
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.GGxt8ieP5tY4uBIn.Item.bFeTvsLg1Ehcl4pg
+      cost: -1
+      manaCost: -1
+      actions: []
+      allowLinkedCapacity: true
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866256
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: bP0dGKRPVsgA3nTD
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.bP0dGKRPVsgA3nTD'
+  - folder: vQoWzuBnXuSDEFsB
+    name: Parangon elfe bleu
+    type: capacity
+    img: icons/magic/water/elemental-water.webp
+    system:
+      description: "<p>Le PJ augmente ses valeurs de <strong>CON et SAG\_de +2</strong>.</p>"
+      source: ''
+      origin: Livre du Joueur p.72
+      slug: ''
+      inGame: <p>Bonus permanent en CON et PER.</p>
+      subtype: ''
+      actionType: none
+      learned: false
+      rank: 5
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.bFeTvsLg1Ehcl4pg
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.FLu1lgQWmup2Pm4z
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: false
+            temporary: false
+            visible: false
+            enabled: false
+            noManaCost: false
+            noChargesUsed: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.FLu1lgQWmup2Pm4z
+              subtype: ability
+              target: con
+              value: '2'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.FLu1lgQWmup2Pm4z
+              subtype: ability
+              target: per
+              value: '2'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866913
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: FLu1lgQWmup2Pm4z
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.FLu1lgQWmup2Pm4z'
+  - folder: oXin2F69W6OYUCr3
+    name: 'Trait : Lumière des étoiles'
+    type: capacity
+    img: icons/magic/life/heart-hand-gold-green.webp
+    system:
+      description: "<p>Pour un Elfe, l’obscurité de la nuit sous la lumière\_des étoiles n’est que de la pénombre, où seuls\_les petits détails lui échappent.</p>"
+      source: ''
+      origin: Livre du Joueur p.71
+      slug: ''
+      inGame: >-
+        <p>Ajoute la Vision dans le noir en bonus permanent, à activer dans la
+        barre latérale de la feuille de personnage.</p>
+      subtype: ''
+      actionType: none
+      learned: true
+      rank: 0
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: null
+      cost: 0
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.trqF9SpIsEJFZBA5
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: false
+            temporary: false
+            visible: false
+            enabled: true
+            noManaCost: false
+            noChargesUsed: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.trqF9SpIsEJFZBA5
+              subtype: state
+              target: darkvision
+              value: '30'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866939
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: trqF9SpIsEJFZBA5
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.trqF9SpIsEJFZBA5'
+  - folder: BifroNnJXDduzvYU
+    name: Marin
+    type: profile
+    img: icons/skills/trades/profession-sailing-ship.webp
+    system:
+      description: "<p><strong>Peuple privilégié :</strong>\_Elfe bleu</p><p>Ayant fait de la mer son foyer et des embruns\_son parfum, le marin passe l’essentiel de sa vie\_sur les flots. Il ne reste jamais bien longtemps\_sur la terre ferme et retourne rapidement vers les\_océans, que ce soit à bord d’un navire marchand,\_d’un bateau de pêche ou d’un bâtiment militaire.</p>"
+      source: ''
+      origin: Livre du Joueur p.60
+      slug: ''
+      maxDefenseArmor: 0
+      modifiers:
+        - type: profile
+          source: Actor.DYuAkgWBaVli3qHu.Item.mzlZBDXXssH8KJVm
+          subtype: resource
+          target: mp
+          value: '@niv+@per'
+          additionalInfos: ''
+          apply: self
+          choiceGroup: 0
+        - type: profile
+          source: Actor.DYuAkgWBaVli3qHu.Item.mzlZBDXXssH8KJVm
+          subtype: combat
+          target: melee
+          value: '1'
+          additionalInfos: ''
+          apply: self
+          choiceGroup: 0
+        - type: profile
+          source: Actor.DYuAkgWBaVli3qHu.Item.mzlZBDXXssH8KJVm
+          subtype: combat
+          target: ranged
+          value: '1'
+          additionalInfos: ''
+          apply: self
+          choiceGroup: 0
+      martialTrainingsWeapons:
+        unarmed: true
+        staff: true
+        ironStaff: true
+        dagger: true
+        greatSword: false
+        bastardSword: false
+        shortSword: false
+        longSword: false
+        spear: false
+        flail: false
+        greatFlail: false
+        club: true
+        axe: false
+        greatAxe: false
+        lance: false
+        cavalryLance: false
+        hammer: false
+        mace: false
+        pike: false
+        rapier: false
+        stiletto: false
+        swiftblade: false
+        handCrossbow: false
+        lightCrossbow: false
+        heavyCrossbow: false
+        shortBow: true
+        longBow: true
+        throwingKnife: false
+        throwingDagger: true
+        sling: true
+        throwingAxe: false
+        javelin: false
+        throwingSpear: false
+        handCannon: false
+        musket: false
+      martialTrainingsArmors:
+        paddedClothFur: true
+        leather: true
+        studdedLeather: true
+        chainShirt: false
+        chainMail: false
+        plateArmor: false
+        fullPlate: false
+      martialTrainingsShields:
+        smallShield: true
+        largeShield: false
+      paths:
+        - Actor.DYuAkgWBaVli3qHu.Item.ZO0oVXllreVCdljc
+        - Actor.DYuAkgWBaVli3qHu.Item.bFjrLYC0wqXkBULz
+        - Actor.DYuAkgWBaVli3qHu.Item.rUbcJrk1ogw1NMJs
+      proficiencies: []
+      mainProfile: true
+      family: aventurier
+      gmNotes: ''
+      equipment: []
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866990
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: mzlZBDXXssH8KJVm
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.mzlZBDXXssH8KJVm'
+  - folder: Mf0xrs9ecCLidANW
+    name: Voie de l’Acrobatie
+    type: path
+    img: icons/skills/movement/feet-winged-sandals-tan.webp
+    _id: ZO0oVXllreVCdljc
+    system:
+      description: ''
+      source: ''
+      origin: Livre du Joueur p.127
+      slug: ''
+      subtype: profile
+      capacities:
+        - Actor.DYuAkgWBaVli3qHu.Item.JcZ9SHBtaeDG8O81
+        - Actor.DYuAkgWBaVli3qHu.Item.ahc71diRgcRaQKdh
+        - Actor.DYuAkgWBaVli3qHu.Item.NFlHTYBn68OHZ7fQ
+        - Actor.DYuAkgWBaVli3qHu.Item.U05A1924dniGhwF6
+        - Actor.DYuAkgWBaVli3qHu.Item.dSk0tgHQ5CrDH7Ne
+      rank: 1
+      maxDefenseArmor: 0
+      pvByLevel: 0
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898867026
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.ZO0oVXllreVCdljc'
+  - folder: TUGiA4J9kobOhuBG
+    name: Acrobate
+    type: capacity
+    img: icons/creatures/abilities/paw-print-yellow.webp
+    _id: JcZ9SHBtaeDG8O81
+    system:
+      description: "<p>Le PJ obtient un bonus de <strong>+5 à tous ses tests de\_DEX</strong> visant à réaliser des <strong>acrobaties</strong>, <strong>conserver\_son équilibre</strong>, <strong>faire des sauts</strong> ou <strong>de l’escalade</strong>.</p><blockquote><p><strong><span style=\"text-decoration:underline\">Capacité avancée\_:</span></strong> le bonus passe à +10.</p></blockquote>"
+      source: ''
+      origin: Livre du Joueur p.126
+      slug: ''
+      inGame: >-
+        <p>Bonus permanent aux test d'AGI.</p><p>Si le PJ obtient la capacité
+        avancée, modifiez le champs Valeur du Modificateur de l'action pour
+        inscrire "10".</p>
+      subtype: ''
+      actionType: none
+      learned: true
+      rank: 1
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.ZO0oVXllreVCdljc
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.JcZ9SHBtaeDG8O81
+          indice: 0
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: false
+            temporary: false
+            noChargesUsed: false
+            visible: false
+            enabled: true
+            noManaCost: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.JcZ9SHBtaeDG8O81
+              subtype: skill
+              target: agi
+              value: '5'
+              apply: self
+              additionalInfos: Acrobatie / Équilibre / Sauts / Escalade
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898867088
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.JcZ9SHBtaeDG8O81'
+  - folder: TUGiA4J9kobOhuBG
+    name: Grâce féline
+    type: capacity
+    img: icons/creatures/abilities/cougar-pounce-stalk-black.webp
+    system:
+      description: "<p>Le PJ ajoute son Mod. de <strong>CHA en DEF et en\_initiative</strong> (en plus du Mod. habituel de DEX).</p><blockquote><p><span style=\"text-decoration:underline\"><strong><span style=\"text-decoration:underline\">Capacité avancée\_:</span></strong></span> le PJ ajoute son Mod. de\_CHA à tous les tests de discrétion et d’esquive.</p></blockquote>"
+      source: ''
+      origin: Livre du Joueur p.126
+      slug: ''
+      inGame: >-
+        <p>Bonus permanent en DEF et Initiative.</p><p>Si le PJ obtient la
+        capacité avancée, ajoutez simplement la Condition "est appris" sur la
+        seconde action permettant d'obtenir le bonus permanent aux tests
+        d'AGI.</p>
+      subtype: ''
+      actionType: none
+      learned: false
+      rank: 2
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.ZO0oVXllreVCdljc
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.ahc71diRgcRaQKdh
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: false
+            temporary: false
+            noChargesUsed: false
+            visible: false
+            enabled: false
+            noManaCost: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.ahc71diRgcRaQKdh
+              subtype: combat
+              target: init
+              value: '@cha'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.ahc71diRgcRaQKdh
+              subtype: combat
+              target: def
+              value: '@cha'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+          resolvers: []
+        - source: Actor.DYuAkgWBaVli3qHu.Item.ahc71diRgcRaQKdh
+          indice: 1
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: false
+            temporary: false
+            noChargesUsed: false
+            visible: false
+            enabled: false
+            noManaCost: false
+          conditions: []
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.ahc71diRgcRaQKdh
+              subtype: skill
+              target: agi
+              value: '@cha'
+              apply: self
+              additionalInfos: Discrétion / Esquive
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898867140
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: ahc71diRgcRaQKdh
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.ahc71diRgcRaQKdh'
+  - folder: TUGiA4J9kobOhuBG
+    name: Lanceur de couteau
+    type: capacity
+    img: icons/skills/ranged/dagger-thrown-jeweled-green.webp
+    system:
+      description: "<p>Une fois par tour, en plus de ses autres actions,\_le PJ peut lancer un couteau ou une dague sur\_une cible à distance (portée maximale: 10 m)\_en réussissant <strong>un test d’attaque à distance</strong>. </p><p>Cette\_attaque est une <strong>action gratuite</strong>. Elle occasionne\_<strong>[1d4 + Mod. de DEX] de DM</strong>.</p>"
+      source: ''
+      origin: Livre du Joueur p.126
+      slug: ''
+      inGame: <p>L'action permet de réaliser l'attaque à distance.</p>
+      subtype: ''
+      actionType: f
+      learned: false
+      rank: 3
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.ZO0oVXllreVCdljc
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.NFlHTYBn68OHZ7fQ
+          indice: 0
+          label: portée 10m
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: ranged
+          actionType: none
+          properties:
+            activable: true
+            temporary: false
+            noChargesUsed: false
+            visible: false
+            enabled: false
+            noManaCost: false
+          conditions:
+            - predicate: isLearned
+          resolvers:
+            - type: attack
+              bonusDiceAdd: false
+              malusDiceAdd: false
+              skill:
+                formula: '@atd'
+                crit: ''
+                difficulty: '@cible.def'
+              dmg:
+                formula: 1d4 +@agi
+              target:
+                type: single
+                scope: all
+                number: '0'
+              additionalEffect:
+                active: false
+                applyOn: success
+                statuses: []
+                duration: '0'
+                unit: round
+              hasAttackSuccessThreshold: false
+              halfDmgOnSave: true
+          modifiers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898867207
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: NFlHTYBn68OHZ7fQ
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.NFlHTYBn68OHZ7fQ'
+  - folder: TUGiA4J9kobOhuBG
+    name: Esquive acrobatique
+    type: capacity
+    img: icons/magic/air/air-wave-gust-smoke-yellow.webp
+    system:
+      description: "<p>Une fois par tour, le PJ peut réaliser une esquive\_en réussissant <strong>un test d’attaque à distance</strong>\_contre une <strong>difficulté égale au score obtenu\_par son adversaire</strong> lors de son attaque.</p><p> En cas\_de réussite, <strong>le PJ ne subit aucun DM</strong>. Si cette\_attaque était un critique, il subit tout de même\_des DM normaux (et annule donc l’effet critique «dégâts doublés»).</p>"
+      source: ''
+      origin: Livre du Joueur p.126
+      slug: ''
+      inGame: >-
+        <p>L'action permet de réaliser l'attaque à distance sans difficulté.
+        Ajoutez cette dernière sur la fenêtre de l'attaque ou interpréter
+        seulement le résultat obtenu.</p>
+      subtype: ''
+      actionType: none
+      learned: false
+      rank: 4
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.ZO0oVXllreVCdljc
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.U05A1924dniGhwF6
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: ranged
+          actionType: none
+          properties:
+            activable: true
+            temporary: false
+            noChargesUsed: false
+            visible: false
+            enabled: false
+            noManaCost: false
+          conditions:
+            - predicate: isLearned
+          resolvers:
+            - type: attack
+              bonusDiceAdd: false
+              malusDiceAdd: false
+              skill:
+                formula: '@atd'
+                crit: ''
+                difficulty: ''
+              dmg:
+                formula: ''
+              target:
+                type: single
+                scope: all
+                number: '0'
+              additionalEffect:
+                active: false
+                applyOn: success
+                statuses: []
+                duration: '0'
+                unit: round
+              hasAttackSuccessThreshold: false
+              halfDmgOnSave: true
+          modifiers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898867313
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: U05A1924dniGhwF6
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.U05A1924dniGhwF6'
+  - folder: TUGiA4J9kobOhuBG
+    name: Dextérité héroïque
+    type: capacity
+    img: icons/skills/movement/arrows-up-trio-red.webp
+    system:
+      description: "<p>Le PJ augmente son score de\_<strong>DEX de +2</strong> et peut désormais\_<strong>lancer deux d20</strong> à chaque fois\_qu’un test de DEX lui est demandé et conserver le meilleur\_résultat.</p>"
+      source: ''
+      origin: Livre du Joueur p.126
+      slug: ''
+      inGame: <p>Bonus permanent et Dé Bonus en AGI.</p>
+      subtype: ''
+      actionType: none
+      learned: false
+      rank: 5
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.ZO0oVXllreVCdljc
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.dSk0tgHQ5CrDH7Ne
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: false
+            temporary: false
+            noChargesUsed: false
+            visible: false
+            enabled: false
+            noManaCost: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.dSk0tgHQ5CrDH7Ne
+              subtype: ability
+              target: agi
+              value: '2'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.dSk0tgHQ5CrDH7Ne
+              subtype: bonusDice
+              target: agi
+              value: '0'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898867446
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: dSk0tgHQ5CrDH7Ne
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.dSk0tgHQ5CrDH7Ne'
+  - folder: Mf0xrs9ecCLidANW
+    name: Voie de l’Archerie
+    type: path
+    img: icons/weapons/bows/bow-ornamental-carved-brown.webp
+    system:
+      description: ''
+      source: ''
+      origin: Livre du Joueur p.127
+      slug: ''
+      subtype: profile
+      capacities:
+        - Actor.DYuAkgWBaVli3qHu.Item.JoWRxFVJBODC25Bf
+        - Actor.DYuAkgWBaVli3qHu.Item.mxzzN3jyh77lzX8Y
+        - Actor.DYuAkgWBaVli3qHu.Item.5yflWe6LJelDotoV
+        - Actor.DYuAkgWBaVli3qHu.Item.sWkxcOgzJC7VawuK
+        - Actor.DYuAkgWBaVli3qHu.Item.mdg1Ui1q7lXn7AXf
+      rank: 1
+      maxDefenseArmor: 0
+      pvByLevel: 0
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898867551
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: bFjrLYC0wqXkBULz
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.bFjrLYC0wqXkBULz'
+  - folder: lf3tHiZeN0M56s5z
+    name: Sens affûtés
+    type: capacity
+    img: icons/skills/ranged/person-archery-bow-attack-orange.webp
+    system:
+      description: "<p>Le PJ gagne un bonus de <strong>+5 à tous ses tests\_de SAG</strong> sollicitant la <strong>perception</strong> (vue, ouïe,\_vigilance, etc.). De plus, il ajoute son Mod. de\_<strong>SAG aux dégâts qu’il inflige avec un arc</strong>.</p><blockquote><p><span style=\"text-decoration:underline\"><strong><span style=\"text-decoration:underline\">Capacité avancée\_:</span></strong></span> le PJ ajoute son bonus de\_SAG à l’initiative.</p></blockquote>"
+      source: ''
+      origin: Livre du Joueur p.127
+      slug: ''
+      inGame: "<p>La première action donne le bonus permanent en PER.\_</p><p>La seconde action activable permet d'obtenir le bonus de PER en DM.</p><p>Si le PJ obtient la capacité avancée, ajoutez simplement la Condition \"est appris\" sur l'action pour obtenir l'action activable donnant le bonus de PER à l'Initiative.</p>"
+      subtype: ''
+      actionType: none
+      learned: true
+      rank: 1
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.bFjrLYC0wqXkBULz
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.JoWRxFVJBODC25Bf
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: false
+            temporary: false
+            noChargesUsed: false
+            visible: false
+            enabled: true
+            noManaCost: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.JoWRxFVJBODC25Bf
+              subtype: skill
+              target: per
+              value: '5'
+              apply: self
+              additionalInfos: Perception (vue, ouïe,  vigilance...)
+              choiceGroup: 0
+          resolvers: []
+        - source: Actor.DYuAkgWBaVli3qHu.Item.JoWRxFVJBODC25Bf
+          indice: 1
+          label: Utilisation d'un Arc
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: false
+            temporary: false
+            noChargesUsed: false
+            visible: false
+            enabled: true
+            noManaCost: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.JoWRxFVJBODC25Bf
+              subtype: combat
+              target: init
+              value: '@per'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+          resolvers: []
+        - source: Actor.DYuAkgWBaVli3qHu.Item.JoWRxFVJBODC25Bf
+          indice: 2
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: false
+            temporary: false
+            noChargesUsed: false
+            visible: false
+            enabled: true
+            noManaCost: false
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.JoWRxFVJBODC25Bf
+              subtype: combat
+              target: init
+              value: '@per'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+          conditions:
+            - predicate: isEquipped
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898867732
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: JoWRxFVJBODC25Bf
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.JoWRxFVJBODC25Bf'
+  - folder: lf3tHiZeN0M56s5z
+    name: Tir aveugle
+    type: capacity
+    img: icons/skills/ranged/arrow-flying-white-blue.webp
+    system:
+      description: "<p>Le PJ peut <strong>attaquer à distance un ennemi qu’il ne\_voit pas</strong> (par exemple invisible ou dissimulé dans\_le noir total), mais dont il connaît l’existence et\_la position approximative, comme s’il le voyait,\_donc sans le malus causé par le fait qu’il ne le\_voit pas.</p><blockquote><p><span style=\"text-decoration:underline\"><strong><span style=\"text-decoration:underline\">Capacité avancée\_:</span></strong></span> l’utilisation de la capacité\_nécessite une action d’attaque au lieu d’une\_action limitée.</p></blockquote>"
+      source: ''
+      origin: Livre du Joueur p.127
+      slug: ''
+      inGame: >-
+        <p>Pas d'effet automatique</p><p>Si le PJ obtient la capacité avancée,
+        modifiez le Temps d'action depuis l'onglet "Détails".</p>
+      subtype: ''
+      actionType: l
+      learned: false
+      rank: 2
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.GGxt8ieP5tY4uBIn.Item.bFjrLYC0wqXkBULz
+      cost: -1
+      manaCost: -1
+      actions: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866256
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: mxzzN3jyh77lzX8Y
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.mxzzN3jyh77lzX8Y'
+  - folder: lf3tHiZeN0M56s5z
+    name: Tir rapide
+    type: capacity
+    img: icons/weapons/bows/shortbow-arrows-black.webp
+    system:
+      description: "<p>Le PJ peut porter <strong>deux attaques à distance\_pendant ce tour</strong>.</p>"
+      source: ''
+      origin: Livre du Joueur p.127
+      slug: ''
+      inGame: <p>Pas d'effet automatique.</p>
+      subtype: ''
+      actionType: l
+      learned: false
+      rank: 3
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.GGxt8ieP5tY4uBIn.Item.bFjrLYC0wqXkBULz
+      cost: -1
+      manaCost: -1
+      actions: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866256
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: 5yflWe6LJelDotoV
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.5yflWe6LJelDotoV'
+  - folder: lf3tHiZeN0M56s5z
+    name: Flèche de mort
+    type: capacity
+    img: icons/skills/ranged/projectile-explosion-black-orange.webp
+    system:
+      description: "<p>Le PJ <strong>lance deux d20 pour son attaque</strong> et\_conserve le meilleur résultat. Les <strong>dégâts de la\_flèche sont doublés</strong>.</p>"
+      source: ''
+      origin: Livre du Joueur p.127
+      slug: ''
+      inGame: >-
+        <p>L'action permet de réaliser une attaque à distance avec un Dé Bonus
+        reprenant les valeurs <strong>de la première arme équipée</strong>.</p>
+      subtype: ''
+      actionType: l
+      learned: false
+      rank: 4
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.bFjrLYC0wqXkBULz
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.sWkxcOgzJC7VawuK
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: ranged
+          actionType: none
+          properties:
+            activable: true
+            temporary: false
+            noChargesUsed: false
+            visible: false
+            enabled: false
+            noManaCost: false
+          conditions:
+            - predicate: isLearned
+          resolvers:
+            - type: attack
+              bonusDiceAdd: true
+              malusDiceAdd: false
+              skill:
+                formula: '@arme.skill'
+                crit: ''
+                difficulty: '@cible.def'
+              dmg:
+                formula: (@arme.dmg)*2
+              target:
+                type: single
+                scope: all
+                number: '0'
+              additionalEffect:
+                active: false
+                applyOn: success
+                statuses: []
+                duration: '0'
+                unit: round
+              hasAttackSuccessThreshold: false
+              halfDmgOnSave: true
+          modifiers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898867871
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: sWkxcOgzJC7VawuK
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.sWkxcOgzJC7VawuK'
+  - folder: lf3tHiZeN0M56s5z
+    name: Dans le mille
+    type: capacity
+    img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+    system:
+      description: "<p><strong>Pour une attaque à distance</strong>, le PJ peut <strong>choisir\_d’utiliser 1d12</strong> en attaque au lieu du d20\_habituel (et il ajoute normalement son score\_d’attaque à distance). Si l’attaque est réussie,\_il ajoute <strong>2d6 aux DM</strong>. </p><p>Cette capacité peut par\_exemple être utilisée avec\_@UUID[Item.DIBwIDRbgytaExZ6]{Tir rapide} ou  @UUID[Item.I9xtdTQ6CM6vB63X]{Flèche de mort} (le bonus de 2d6 aux DM n’est pas\_doublé).</p>"
+      source: ''
+      origin: Livre du Joueur p.127
+      slug: ''
+      inGame: >-
+        <p>L'action activable permet d'appliquer un Dé Malus à l'attaque à
+        distance et un bonus de 2d6 aux DM.</p>
+      subtype: ''
+      actionType: none
+      learned: false
+      rank: 5
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.bFjrLYC0wqXkBULz
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.mdg1Ui1q7lXn7AXf
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: true
+            temporary: true
+            noChargesUsed: false
+            visible: false
+            enabled: false
+            noManaCost: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.mdg1Ui1q7lXn7AXf
+              subtype: malusDice
+              target: ranged
+              value: '0'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.mdg1Ui1q7lXn7AXf
+              subtype: combat
+              target: damRanged
+              value: 2d6
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898868000
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: mdg1Ui1q7lXn7AXf
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.mdg1Ui1q7lXn7AXf'
+  - folder: qHR1W8IIN4msKM5x
+    name: Voie du Pugilat
+    type: path
+    img: icons/skills/melee/unarmed-punch-fist-yellow-red.webp
+    system:
+      description: ''
+      source: ''
+      origin: Livre du Joueur p.125
+      slug: ''
+      subtype: profile
+      capacities:
+        - Actor.DYuAkgWBaVli3qHu.Item.loB0gd4adyGtfZWK
+        - Actor.DYuAkgWBaVli3qHu.Item.iXkjWeDzppn6PoJ3
+        - Actor.DYuAkgWBaVli3qHu.Item.IGB2jTYIUHmbs7iO
+        - Actor.DYuAkgWBaVli3qHu.Item.it5KTOvTvSX0Zjj4
+        - Actor.DYuAkgWBaVli3qHu.Item.2S5p46ai7iXjNytA
+      rank: 0
+      maxDefenseArmor: 0
+      pvByLevel: 0
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898868062
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: rUbcJrk1ogw1NMJs
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.rUbcJrk1ogw1NMJs'
+  - folder: xQHZZt880DYJregI
+    name: Poings de fer
+    type: capacity
+    img: icons/skills/melee/unarmed-punch-fist-yellow-red.webp
+    system:
+      description: "<p>Lorsqu’il <strong>combat à mains nues</strong>, le PJ peut (s’il le souhaite) <strong>utiliser son score d’attaque à distance</strong>\_au lieu de celui d’attaque au contact. </p><p>Au rang 1\_de cette voie, il inflige <strong>[1d6 + Mod. de FOR]\_DM létaux</strong>. Ces DM passent à <strong>1d8 au rang 3</strong>\_et à <strong>1d10 au rang 5</strong>.</p><blockquote><p><span style=\"text-decoration:underline\"><strong><span style=\"text-decoration:underline\">Capacité avancée :</span></strong></span> la valeur du dé des DM\_est augmentée d’une catégorie, jusqu’au d12\_au rang 5.</p></blockquote>"
+      source: ''
+      origin: Livre du Joueur p.125
+      slug: ''
+      inGame: >-
+        <p>La première action permet de réaliser l'attaque à Mains nues avec le
+        score d'attaque de contact. La deuxième permet de réaliser l'attaque
+        avec le score d'attaque à distance.</p><p>Si le PJ obtient la capacité
+        avancée, modifiez sur les deux actions la valeur du champs "Dommages"
+        des Résolutions par "<strong>@rang[1d8,1d8,1d10,1d10,1d12]
+        +@for]</strong>"</p>
+      subtype: ''
+      actionType: a
+      learned: false
+      rank: 1
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.rUbcJrk1ogw1NMJs
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.loB0gd4adyGtfZWK
+          indice: 0
+          label: Mains nues (CàC)
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: melee
+          actionType: none
+          properties:
+            activable: true
+            temporary: false
+            noChargesUsed: false
+            visible: false
+            enabled: false
+            noManaCost: false
+          conditions:
+            - predicate: isLearned
+          resolvers:
+            - type: attack
+              bonusDiceAdd: false
+              malusDiceAdd: false
+              skill:
+                formula: '@atc'
+                crit: ''
+                difficulty: '@cible.def'
+              dmg:
+                formula: '@rang[1d6,1d6,1d8,1d8,1d10] +@for'
+              target:
+                type: single
+                scope: all
+                number: '0'
+              additionalEffect:
+                active: false
+                applyOn: success
+                statuses: []
+                duration: '0'
+                unit: round
+              hasAttackSuccessThreshold: false
+              halfDmgOnSave: true
+          modifiers: []
+        - source: Actor.DYuAkgWBaVli3qHu.Item.loB0gd4adyGtfZWK
+          indice: 1
+          label: Mains nues (Dist)
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: melee
+          actionType: none
+          properties:
+            activable: true
+            temporary: false
+            noChargesUsed: false
+            visible: false
+            enabled: false
+            noManaCost: false
+          conditions:
+            - predicate: isLearned
+          resolvers:
+            - type: attack
+              bonusDiceAdd: false
+              malusDiceAdd: false
+              skill:
+                formula: '@atd'
+                crit: ''
+                difficulty: '@cible.def'
+              dmg:
+                formula: '@rang[1d6,1d6,1d8,1d8,1d10] +@for'
+              target:
+                type: single
+                number: '0'
+                scope: all
+              additionalEffect:
+                active: false
+                applyOn: success
+                statuses: []
+                duration: '0'
+                unit: round
+              hasAttackSuccessThreshold: false
+              halfDmgOnSave: true
+          modifiers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898868218
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: loB0gd4adyGtfZWK
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.loB0gd4adyGtfZWK'
+  - folder: xQHZZt880DYJregI
+    name: Peau de pierre
+    type: capacity
+    img: icons/magic/defensive/armor-stone-skin.webp
+    system:
+      description: "<p>Le PJ est particulièrement endurci, il reçoit un\_<strong>bonus de DEF égal à son Mod. de CON</strong>.</p><blockquote><p><span style=\"text-decoration:underline\"><strong><span style=\"text-decoration:underline\">Capacité avancée :</span></strong></span> le bonus de DEF passe à\_[Mod. de CON +1].</p></blockquote>"
+      source: ''
+      origin: Livre du Joueur p.125
+      slug: ''
+      inGame: >-
+        <p>Bonus permanent en DEF.</p><p>Si le PJ obtient la capacité avancée,
+        remplacer la valeur du Modificateur de l'action par "<strong>@con
+        +1</strong>".</p>
+      subtype: ''
+      actionType: none
+      learned: false
+      rank: 2
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.rUbcJrk1ogw1NMJs
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.iXkjWeDzppn6PoJ3
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: false
+            temporary: false
+            noChargesUsed: false
+            visible: false
+            enabled: false
+            noManaCost: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.iXkjWeDzppn6PoJ3
+              subtype: combat
+              target: def
+              value: '@con'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898868337
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: iXkjWeDzppn6PoJ3
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.iXkjWeDzppn6PoJ3'
+  - folder: xQHZZt880DYJregI
+    name: Peau d’acier
+    type: capacity
+    img: icons/magic/earth/strike-fist-stone-gray.webp
+    system:
+      description: "<p>Le PJ ne sent plus la douleur et ignore les\_égratignures, il <strong>réduit tous les DM subis de 2\_points</strong>. Il subit toujours au moins 1 point de\_DM de chaque attaque reçue.</p>"
+      source: ''
+      origin: Livre du Joueur p.125
+      slug: ''
+      inGame: <p>Bonus permanent ajoutant une RD 2.</p>
+      subtype: ''
+      actionType: none
+      learned: false
+      rank: 3
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.rUbcJrk1ogw1NMJs
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.IGB2jTYIUHmbs7iO
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: false
+            temporary: false
+            noChargesUsed: false
+            visible: false
+            enabled: false
+            noManaCost: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.IGB2jTYIUHmbs7iO
+              subtype: combat
+              target: dr
+              value: '2'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898868536
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: IGB2jTYIUHmbs7iO
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.IGB2jTYIUHmbs7iO'
+  - folder: xQHZZt880DYJregI
+    name: Déluge de coups
+    type: capacity
+    img: icons/skills/targeting/crosshair-triple-strike-orange.webp
+    system:
+      description: "<p>Lors de son tour, <strong>le PJ peut</strong> <strong>effectuer deux\_attaques </strong>à mains nues sur des cibles de son choix\_ou deux attaques avec une arme. </p><p>Alternativement, il peut <strong>choisir de porter trois attaques en\_utilisant un d12</strong> en attaque pour chacune d’elles\_(au lieu d’un d20).</p>"
+      source: ''
+      origin: Livre du Joueur p.125
+      slug: ''
+      inGame: >-
+        <p>L'action activable permet d'obtenir un Dé Malus aux attaques de
+        contact lorsque le PJ souhaite réaliser 3 attaques.</p>
+      subtype: ''
+      actionType: l
+      learned: false
+      rank: 4
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.rUbcJrk1ogw1NMJs
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.it5KTOvTvSX0Zjj4
+          indice: 0
+          label: 3 Attaques
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: debuff
+          actionType: none
+          properties:
+            activable: true
+            temporary: true
+            noChargesUsed: false
+            visible: false
+            enabled: false
+            noManaCost: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.it5KTOvTvSX0Zjj4
+              subtype: malusDice
+              target: melee
+              value: '0'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898868741
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: it5KTOvTvSX0Zjj4
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.it5KTOvTvSX0Zjj4'
+  - folder: xQHZZt880DYJregI
+    name: Force héroïque
+    type: capacity
+    img: icons/skills/movement/arrows-up-trio-red.webp
+    system:
+      description: "<p>Le PJ augmente son score de <strong>FOR de +2</strong> et\_peut désormais <strong>lancer deux d20 à chaque fois\_qu’un test de FOR</strong> lui est demandé et conserver\_le meilleur résultat.</p>"
+      source: ''
+      origin: Livre du Joueur p.125
+      slug: ''
+      inGame: <p>Bonus permanent et Dé Bonus en FOR</p>
+      subtype: ''
+      actionType: none
+      learned: false
+      rank: 5
+      frequency: none
+      charges: {}
+      properties:
+        spell: false
+      path: Actor.DYuAkgWBaVli3qHu.Item.rUbcJrk1ogw1NMJs
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.2S5p46ai7iXjNytA
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: false
+            temporary: false
+            noChargesUsed: false
+            visible: false
+            enabled: false
+            noManaCost: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.2S5p46ai7iXjNytA
+              subtype: bonusDice
+              target: for
+              value: '0'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.2S5p46ai7iXjNytA
+              subtype: ability
+              target: for
+              value: '2'
+              apply: self
+              additionalInfos: ''
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898868889
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: 2S5p46ai7iXjNytA
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.2S5p46ai7iXjNytA'
+  - folder: YNQjOYZxGhjayb1v
+    name: Détection de l’invisible
+    type: capacity
+    img: icons/magic/perception/eye-ringed-glow-angry-teal.webp
+    system:
+      description: "<p><strong>Pendant [5 + Mod. de SAG] tours</strong>, le PJ <strong>détecte\_les créatures invisibles ou cachées à moins de\_30 mètres</strong> et <strong>perçoit si un sort de Clairvoyance</strong>\_affecte l’endroit. </p><p><strong>Aveuglé ou dans le noir, ce sort\_lui permet de voir normalement</strong>.</p><blockquote><p><span style=\"text-decoration:underline\"><strong><span style=\"text-decoration:underline\">Capacité avancée :</span></strong></span> le PJ peut lancer ce sort\_en action de mouvement au lieu d’une action\_d’attaque mais ne peut user de concentration\_dans ces conditions.</p></blockquote>"
+      source: ''
+      origin: Livre du Joueur p.134
+      slug: ''
+      inGame: >-
+        <p>L'action activable permet d'obtenir la Vision dans le noir qui peut
+        être activée dans la barre latérale de la feuille du
+        Personnage.</p><p>Le reste des effets est à gérer manuellement.</p><p>Si
+        le PJ obtient la capacité avancée, ajoutez un Temps d'action "Action de
+        mouvement" dans l'onglet "Détails".</p><blockquote><p><strong>Note :
+        Pour utiliser la "concentration" faites SHIFT+CLIC sur
+        l'action</strong></p></blockquote>
+      subtype: ''
+      actionType: none
+      learned: true
+      rank: 2
+      frequency: none
+      charges: {}
+      properties:
+        spell: true
+      path: null
+      cost: 0
+      manaCost: -1
+      actions:
+        - source: Actor.DYuAkgWBaVli3qHu.Item.mkOQD1OZt7ks8Enj
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: buff
+          actionType: none
+          properties:
+            activable: false
+            temporary: false
+            noChargesUsed: false
+            visible: false
+            enabled: true
+            noManaCost: false
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.DYuAkgWBaVli3qHu.Item.mkOQD1OZt7ks8Enj
+              subtype: state
+              target: darkvision
+              value: '30'
+              apply: self
+              additionalInfos: Ne pas être surpris
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: Actor.GGxt8ieP5tY4uBIn.Item.wUZCMorKgXFlhGT0
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898868962
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: mkOQD1OZt7ks8Enj
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.mkOQD1OZt7ks8Enj'
+  - name: Mains nues
+    type: equipment
+    img: icons/skills/melee/unarmed-punch-fist.webp
+    _id: bwUmODTqsTqPbRr9
+    system:
+      description: >-
+        <p>Dans le cas du combat à mains nues, les DM sont généralement
+        temporaires, sauf pour les moines</p>
+      source: ''
+      origin: ''
+      slug: mains-nues
+      tags:
+        - dmtemporaires
+      subtype: weapon
+      martialCategory: unarmed
+      quantity:
+        current: 1
+        max: 1
+        destroyIfEmpty: false
+      charges:
+        current: null
+        max: null
+        destroyIfEmpty: false
+      weight:
+        value: 0
+        unit: kg
+      price:
+        value: 0
+        unit: ''
+      rarity: common
+      equipped: false
+      properties:
+        equipable: true
+        reloadable: false
+        stackable: false
+      usage:
+        oneHand: false
+        twoHand: false
+      actions:
+        - source: Compendium.cof2-base.cof-2-base-items.Item.bwUmODTqsTqPbRr9
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: melee
+          actionType: a
+          properties:
+            visible: false
+            enabled: false
+            activable: true
+            temporary: false
+            noManaCost: false
+            noChargesUsed: false
+          conditions:
+            - predicate: isEquipped
+          resolvers:
+            - type: attack
+              bonusDiceAdd: false
+              malusDiceAdd: false
+              skill:
+                formula: '@atc'
+                crit: ''
+                difficulty: '@cible.def'
+              dmg:
+                formula: 1d3 + @for
+              target:
+                type: none
+                number: '0'
+                scope: all
+              additionalEffect:
+                active: false
+                applyOn: success
+                statuses: []
+                duration: '0'
+                unit: round
+              halfDmgOnSave: true
+              hasAttackSuccessThreshold: false
+          modifiers: []
+      damagetype: impact
+      range:
+        unit: ''
+        base: 0
+        ability: null
+        details: null
+        min: null
+        max: null
+        bonuses:
+          sheet: 0
+          effects: 0
+      gmNotes: ''
+      container: null
+    effects: []
+    flags: {}
+    _stats:
+      compendiumSource: Compendium.cof2-base.cof-2-base-items.Item.bwUmODTqsTqPbRr9
+      duplicateSource: null
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866256
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      exportSource:
+        worldId: cov2-dev
+        uuid: null
+        coreVersion: '12.331'
+        systemId: co2
+        systemVersion: 12.331.0
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    folder: null
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.bwUmODTqsTqPbRr9'
+  - name: Soutenir
+    type: capacity
+    img: icons/skills/social/diplomacy-handshake-yellow.webp
+    _id: 0PawJrcH7daQ8RoJ
+    system:
+      description: >-
+        <p style="text-align:justify">Sacrifiez toutes vos actions pour donner
+        +5 en attaque au contact à un allié lors de sa prochaine attaque contre
+        la créature désignée. Pour soutenir, vous devez être au contact de la
+        créature désignée et cela compte comme une action offensive. Le bonus ne
+        dure pas plus d’un round (jusqu’au tour du personnage, au round
+        suivant).</p>
+      inGame: >-
+        <p>Ciblez l'acteur désigné et cliquez sur l'action pour lui accorder un
+        effet temporaire de +5 en attaque de contact pour 1 round.</p>
+      source: page 216 du livre des règles
+      slug: soutenir
+      subtype: ''
+      actionType: l
+      learned: true
+      rank: 0
+      frequency: none
+      charges:
+        current: 0
+        max: 0
+      properties:
+        spell: false
+      path: null
+      cost: 0
+      manaCost: -1
+      actions:
+        - source: Compendium.cof2-base.cof-2-base-items.Item.0PawJrcH7daQ8RoJ
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          type: buff
+          img: icons/svg/d20-highlight.svg
+          properties:
+            visible: false
+            enabled: false
+            activable: true
+            temporary: false
+            noManaCost: false
+            noChargesUsed: false
+          conditions:
+            - predicate: isOwned
+          modifiers:
+            - type: capacity
+              source: Compendium.cof2-base.cof-2-base-items.Item.0PawJrcH7daQ8RoJ
+              subtype: combat
+              target: melee
+              apply: others
+              value: '5'
+              additionalInfos: ''
+              choiceGroup: 0
+          resolvers:
+            - type: buffDebuff
+              bonusDiceAdd: false
+              malusDiceAdd: false
+              target:
+                type: single
+                scope: all
+                number: '0'
+              additionalEffect:
+                active: true
+                applyOn: always
+                formulaType: damage
+                formula: ''
+                elementType: ''
+                statuses: []
+                duration: '1'
+                unit: round
+                successThreshold: null
+              skill: {}
+              dmg: {}
+              halfDmgOnSave: true
+              hasAttackSuccessThreshold: false
+          actionType: none
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+      origin: ''
+      gmNotes: ''
+    effects: []
+    flags: {}
+    _stats:
+      compendiumSource: Compendium.cof2-base.cof-2-base-items.Item.0PawJrcH7daQ8RoJ
+      duplicateSource: null
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898866256
+      modifiedTime: 1790898866256
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      exportSource: null
+    ownership:
+      default: 0
+      MdLP35I2yaa8z7GV: 3
+    folder: null
+    sort: 0
+    _key: '!actors.items!DYuAkgWBaVli3qHu.0PawJrcH7daQ8RoJ'
+effects:
+  - name: Inconscient
+    img: icons/svg/unconscious.svg
+    description: ''
+    statuses:
+      - unconscious
+    showIcon: 2
+    _id: c0pbpqJiui39EwDt
+    type: base
+    system:
+      changes: []
+    disabled: false
+    start:
+      time: 22397756406
+      combat: null
+      combatant: null
+      initiative: null
+      round: null
+      turn: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    origin: null
+    tint: '#ffffff'
+    transfer: false
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.368'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: 1790898907613
+      modifiedTime: 1790898907613
+      lastModifiedBy: MdLP35I2yaa8z7GV
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!actors.effects!DYuAkgWBaVli3qHu.c0pbpqJiui39EwDt'
+folder: WTbka3SMgKItVqYw
+flags:
+  co2:
+    statuses:
+      unconsciousFromZeroHP: true
+_stats:
+  coreVersion: '14.368'
+  systemId: co2
+  systemVersion: 2.3.12
+  createdTime: 1790898866256
+  modifiedTime: 1790946827674
+  lastModifiedBy: MdLP35I2yaa8z7GV
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+ownership:
+  default: 0
+  MdLP35I2yaa8z7GV: 3
+_id: DYuAkgWBaVli3qHu
+sort: 100000
+_key: '!actors!DYuAkgWBaVli3qHu'

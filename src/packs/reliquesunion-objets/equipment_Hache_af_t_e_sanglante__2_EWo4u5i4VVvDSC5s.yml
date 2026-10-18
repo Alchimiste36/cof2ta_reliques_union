@@ -1,0 +1,156 @@
+folder: vQMiuQFDedz8j3rS
+name: Hache afûtée sanglante +2
+type: equipment
+img: >-
+  modules/cof2ta_reliques_union/assets/ru_objets/armes/hisp_hache_affutee_sanglante.webp
+system:
+  description: "<p>Cette hache à une main est forgée par des artisans orcs talentueux. Elle a reçu des runes magiques qui rend son maniement mortel.</p><p>La hache donne un <strong>bonus de +2 en Attaque et aux DM.</strong>\_</p><p><strong>Sa plage de critique est augmentée de 1.</strong></p><p>En cas de réussite critique, elle inflige <strong>un saignement de +1d4° DM</strong> qui dure jusqu'à une récupération Rapide ou un soin.</p><p><span style=\"text-decoration:underline\"><strong><span style=\"text-decoration:underline\">Attaque vicieuse (L) :</span></strong></span> l'utilisateur <strong>subit un Dé Malus sur son attaque</strong>. En cas de réussite, il <strong>inflige une attaque critique</strong>.</p>"
+  source: ''
+  origin: Livre du Joueur p.157
+  slug: hache
+  tags: []
+  subtype: weapon
+  martialCategory: axe
+  damagetype: slashing
+  quantity:
+    current: 1
+    max: 1
+    destroyIfEmpty: false
+  charges:
+    current: null
+    max: null
+    destroyIfEmpty: false
+  weight:
+    value: 1
+    unit: kg
+  price:
+    value: 6500
+    unit: pa
+  rarity: veryRare
+  equipped: false
+  properties:
+    equipable: true
+    reloadable: false
+    stackable: false
+  usage:
+    oneHand: true
+    twoHand: false
+  actions:
+    - source: Compendium.cof2-base.cof-2-base-items.Item.9QwTmWqfAkPK5ITR
+      indice: 0
+      label: ''
+      chatFlavor: ''
+      img: icons/svg/d20-highlight.svg
+      type: melee
+      actionType: a
+      properties:
+        activable: true
+        temporary: false
+        noChargesUsed: false
+        visible: false
+        enabled: false
+        noManaCost: false
+      conditions:
+        - predicate: isEquipped
+      resolvers:
+        - type: attack
+          bonusDiceAdd: false
+          malusDiceAdd: false
+          skill:
+            formula: '@atc +2'
+            crit: '19'
+            difficulty: '@cible.def'
+          dmg:
+            formula: 1d8 + @for +2
+          target:
+            type: single
+            scope: all
+            number: '0'
+          hasAttackSuccessThreshold: false
+          additionalEffect:
+            active: true
+            applyOn: critical
+            formulaType: damage
+            formula: +1d4°
+            elementType: ''
+            statuses:
+              - bleeding
+            unit: unlimited
+            duration: '0'
+          halfDmgOnSave: true
+      modifiers: []
+    - source: >-
+        Compendium.cof2ta_reliques_union.reliquesunion-objets.Item.EWo4u5i4VVvDSC5s
+      indice: 1
+      label: Attaque Vicieuse
+      chatFlavor: ''
+      img: icons/svg/d20-highlight.svg
+      type: melee
+      actionType: l
+      properties:
+        activable: true
+        temporary: false
+        noChargesUsed: false
+        visible: false
+        enabled: false
+        noManaCost: false
+      conditions:
+        - predicate: isEquipped
+      resolvers:
+        - type: attack
+          bonusDiceAdd: false
+          malusDiceAdd: true
+          skill:
+            formula: '@atc +2'
+            crit: '19'
+            difficulty: '@cible.def'
+          dmg:
+            formula: 1d8 + @for +2
+          target:
+            type: single
+            scope: all
+            number: '0'
+          hasAttackSuccessThreshold: false
+          additionalEffect:
+            active: true
+            applyOn: success
+            formulaType: damage
+            formula: +1d4°
+            elementType: ''
+            statuses:
+              - bleeding
+            duration: '0'
+            unit: unlimited
+          halfDmgOnSave: true
+      modifiers: []
+  range:
+    unit: ''
+    base: 0
+    ability: null
+    details: null
+    min: null
+    max: null
+    bonuses:
+      sheet: 0
+      effects: 0
+    value: null
+  gmNotes: ''
+  container: null
+effects: []
+flags: {}
+_stats:
+  coreVersion: '14.368'
+  systemId: co2
+  systemVersion: 2.3.12
+  createdTime: 1792018130831
+  modifiedTime: 1792107863666
+  lastModifiedBy: MdLP35I2yaa8z7GV
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+ownership:
+  default: 0
+  MdLP35I2yaa8z7GV: 3
+_id: EWo4u5i4VVvDSC5s
+sort: 200000
+_key: '!items!EWo4u5i4VVvDSC5s'

@@ -1,0 +1,81 @@
+folder: xETnONqwpdD2pn42
+name: Billes de Force
+type: capacity
+img: icons/magic/light/projectiles-salvo-teal.webp
+_id: hxVgsngJ6WFnAtyJ
+system:
+  description: "<p>L'utilisateur\_<strong>projette INT billes</strong>\_translucides vers une ou plusieurs cibles. <strong>Ces billes\_touchent automatiquement\_et\_infligent 1d4+1 DM.</strong></p>"
+  source: ''
+  origin: ''
+  slug: ''
+  gmNotes: <p>Pouvoir du Sceptre Arcanique</p>
+  inGame: ''
+  subtype: ''
+  actionType: m
+  learned: false
+  rank: 0
+  frequency: none
+  charges: {}
+  properties:
+    spell: true
+  path: null
+  cost: 0
+  manaCost: 1
+  actions:
+    - source: >-
+        Compendium.cof2ta_reliques_union.reliquesunion-objets.Item.hxVgsngJ6WFnAtyJ
+      indice: 0
+      label: INT billes
+      chatFlavor: ''
+      img: icons/svg/d20-highlight.svg
+      type: magical
+      actionType: none
+      properties:
+        activable: true
+        temporary: false
+        noChargesUsed: false
+        noManaCost: false
+        visible: false
+        enabled: false
+      conditions:
+        - predicate: isLearned
+      resolvers:
+        - type: auto
+          dmg:
+            formula: 1d4+1
+          target:
+            type: multiple
+            number: '0'
+            scope: all
+          additionalEffect:
+            active: false
+            applyOn: success
+            statuses: []
+            duration: '0'
+            unit: round
+          bonusDiceAdd: false
+          malusDiceAdd: false
+          skill: {}
+          halfDmgOnSave: true
+          hasAttackSuccessThreshold: false
+      modifiers: []
+  allowLinkedCapacity: false
+  linkedCapacity: null
+  parentCapacity: null
+effects: []
+sort: 0
+ownership:
+  default: 0
+  MdLP35I2yaa8z7GV: 3
+flags: {}
+_stats:
+  coreVersion: '14.368'
+  systemId: co2
+  systemVersion: 2.3.12
+  createdTime: 1792106949378
+  modifiedTime: 1792107665869
+  lastModifiedBy: MdLP35I2yaa8z7GV
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!hxVgsngJ6WFnAtyJ'

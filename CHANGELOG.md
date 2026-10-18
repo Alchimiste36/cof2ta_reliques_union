@@ -1,3 +1,13 @@
+# 0.6.5
+
+- ajout de multiples objets
+- ajout de multiples Acteurs
+- ajout et modifications d'images
+- Organisation des images non utilisées encore
+- renommage de certaines images
+- organisation des dossiers des compendiums
+- suppression du compendium pour Item Piles
+
 # 0.6.4
 
 - Optimisation d'images avec une compression des toutes les images du dossiers asset

@@ -1,0 +1,90 @@
+folder: wXYeQ5bSlqdz6U3x
+name: Gri-gri
+type: capacity
+img: icons/commodities/treasure/figurine-rabbit.webp
+_id: cqQ2YTIkZOZe78JJ
+system:
+  description: "<p>Le PJ utilise un petit fétiche (crâne d’oiseau,\_petite pierre, statuette) sur lequel il fait couler un\_peu de son sang afin de lui conférer du pouvoir. </p><p>Ce rituel se traduit par le sacrifice temporaire\_de 1 PV. Le fétiche permet ensuite personnage\_portant le gri-gri la relance de 1d20 au moment\_de son choix dans un laps de temps de 12 h. Le\_gri-gri perd son pouvoir au terme de ce délai. En\_rendant la perte du PV permanente (maximum\_de PV réduit de 1), le gri-gri permet de relancer\_1d20 une fois par jour, tous les jours. S’il est\_détruit, le personnage récupère son PV. </p><p>Le PJ\_peut créer ainsi un maximum de [rang atteint\_dans cette voie] gris-gris.</p>"
+  source: ''
+  origin: ''
+  slug: ''
+  gmNotes: ''
+  inGame: ''
+  subtype: ''
+  actionType: l
+  learned: false
+  rank: 1
+  frequency: daily
+  charges:
+    current: 2
+    max: 2
+  properties:
+    spell: false
+  path: null
+  cost: -1
+  manaCost: -1
+  actions:
+    - source: Compendium.cof2ta_reliques_union.cof2ta-objets.Item.cqQ2YTIkZOZe78JJ
+      indice: 0
+      label: ''
+      chatFlavor: ''
+      img: icons/svg/d20-highlight.svg
+      type: debuff
+      actionType: none
+      properties:
+        activable: false
+        temporary: false
+        noChargesUsed: false
+        visible: false
+        enabled: false
+        noManaCost: false
+      conditions:
+        - predicate: isLearned
+      modifiers:
+        - type: capacity
+          source: Compendium.cof2ta_reliques_union.cof2ta-objets.Item.cqQ2YTIkZOZe78JJ
+          subtype: attribute
+          target: hp
+          value: '-@rang'
+          apply: self
+          additionalInfos: ''
+          choiceGroup: 0
+      resolvers: []
+    - source: Compendium.cof2ta_reliques_union.cof2ta-objets.Item.cqQ2YTIkZOZe78JJ
+      indice: 1
+      label: Décompte des Relances
+      chatFlavor: ''
+      img: icons/svg/d20-highlight.svg
+      type: spell
+      actionType: f
+      properties:
+        activable: true
+        temporary: false
+        noChargesUsed: false
+        visible: false
+        enabled: false
+        noManaCost: false
+      conditions:
+        - predicate: isLearned
+      resolvers: []
+      modifiers: []
+  allowLinkedCapacity: false
+  linkedCapacity: null
+  parentCapacity: null
+effects: []
+sort: 0
+ownership:
+  default: 0
+  MdLP35I2yaa8z7GV: 3
+flags: {}
+_stats:
+  coreVersion: '14.368'
+  systemId: co2
+  systemVersion: 2.3.12
+  createdTime: 1792098342835
+  modifiedTime: 1792098750940
+  lastModifiedBy: MdLP35I2yaa8z7GV
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!cqQ2YTIkZOZe78JJ'

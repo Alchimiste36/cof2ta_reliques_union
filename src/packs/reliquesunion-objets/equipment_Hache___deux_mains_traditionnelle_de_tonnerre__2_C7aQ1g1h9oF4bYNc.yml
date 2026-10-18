@@ -1,0 +1,188 @@
+folder: JB8Cj2PaJXDXQq8t
+name: Hache à deux mains traditionnelle de tonnerre +2
+type: equipment
+img: >-
+  modules/cof2ta_reliques_union/assets/ru_objets/armes/glanae_hache_deux_mains_tonnere_2.webp
+system:
+  description: "<p>Cette imposante hache à deux mains vibre dès que quelqu'un la frôle du doigt. Elle a reçu de puissantes runes traditionnelles naines et quiconque l'utilise sans la formation nécessaire risque de se griller au premier coup porté.</p><p>Cette hache à deux mains offre <strong>un bonus de +2 en Attaque et aux DM</strong>. Elle inflige aussi <strong>+1d4° DM de foudre</strong> quand elle touche.</p><h4>Pouvoirs d'Arme Traditionnelle Naine :\_</h4><p><span style=\"text-decoration:underline\"><strong><span style=\"text-decoration:underline\">Rage contrôlée (Passif) :</span></strong></span> la difficulté du test nécessaire pour sortir d'une rage provoquée par la\_@UUID[Compendium.cof2ta_reliques_union.cof2ta-objets.Item.GIGXLoORwVeH9FNw]{Voie de la Férocité} est réduit de 3 (passant de 13 à 10)</p><p><span style=\"text-decoration:underline\"><strong><span style=\"text-decoration:underline\">Onde de Tonnerre (2 PM - L) :</span></strong></span> l'utilisateur frappe le sol avec le tranchant de la hache et projette une onde de foudre tout autour de lui. Les éclairs touchent toutes les créatures au contact de l'utilisateur et se propagent sur deux autres cibles au contact des premières (chaine de 3 cibles maximum partant de chaque case au contact de l'utilisateur). Toutes les cibles qui ratent un test de CON (Résistance à la foudre) Diff.10+CHA subissent 3d4° + CHA DM de foudre et sont Paralysées pendant un round. Les cibles qui reussissent subissent la moitié des DM et ne sont pas Paralysées.</p><p><span style=\"text-decoration:underline\"><strong><span style=\"text-decoration:underline\">Décharge de vie (1 PM) :</span></strong></span> lorsque l'utilisateur tombe à 0 PV, il peut dépenser 1 PM par une action de réaction pour décharger toute la magie de son arme dans son corps. Il est parcouru de décharges électriques durant quelques secondes et gagne, au début de son prochain round, 3d4° PV. Aucun pouvoirs traditionnelle de la hache ne pourra être utilisé pendant 2d4 jours.</p>"
+  source: ''
+  origin: Livre du Joueur p.157
+  slug: hache-a-deux-mains
+  tags: []
+  subtype: weapon
+  martialCategory: greatAxe
+  damagetype: slashing
+  quantity:
+    current: 1
+    max: 1
+    destroyIfEmpty: false
+  charges:
+    current: null
+    max: null
+    destroyIfEmpty: false
+  weight:
+    value: 3
+    unit: kg
+  price:
+    value: 18500
+    unit: pa
+  rarity: unique
+  equipped: false
+  properties:
+    equipable: true
+    reloadable: false
+    stackable: false
+  usage:
+    oneHand: false
+    twoHand: true
+  actions:
+    - source: Compendium.cof2-base.cof-2-base-items.Item.7NTfb6SYuy6wWx8o
+      indice: 0
+      label: ''
+      chatFlavor: ''
+      img: icons/svg/d20-highlight.svg
+      type: melee
+      actionType: a
+      properties:
+        activable: true
+        temporary: false
+        noChargesUsed: false
+        visible: false
+        enabled: false
+        noManaCost: false
+      conditions:
+        - predicate: isEquipped
+      resolvers:
+        - type: attack
+          bonusDiceAdd: false
+          malusDiceAdd: false
+          skill:
+            formula: '@atc +2'
+            crit: ''
+            difficulty: '@cible.def'
+          dmg:
+            formula: 2d6 + @for +1d4° +2
+          target:
+            type: single
+            scope: all
+            number: '0'
+          hasAttackSuccessThreshold: false
+          additionalEffect:
+            active: false
+            applyOn: success
+            statuses: []
+            duration: '0'
+            unit: round
+          halfDmgOnSave: true
+      modifiers: []
+    - source: >-
+        Compendium.cof2ta_reliques_union.reliquesunion-objets.Item.C7aQ1g1h9oF4bYNc
+      indice: 1
+      label: Onde de Tonnerre (2 PM)
+      chatFlavor: ''
+      img: icons/svg/d20-highlight.svg
+      type: magical
+      actionType: l
+      properties:
+        activable: true
+        temporary: false
+        noChargesUsed: false
+        visible: false
+        enabled: false
+        noManaCost: false
+      conditions:
+        - predicate: isEquipped
+      resolvers:
+        - type: save
+          saveAbility: con
+          saveDifficulty: 10+@cha
+          dmg:
+            formula: 3d4° +@cha
+          halfDmgOnSave: true
+          target:
+            type: multiple
+            number: '0'
+            scope: all
+          additionalEffect:
+            active: true
+            applyOn: saveFailure
+            formulaType: damage
+            formula: ''
+            elementType: ''
+            statuses:
+              - paralysis
+            duration: '1'
+            unit: round
+          bonusDiceAdd: false
+          malusDiceAdd: false
+          skill: {}
+          hasAttackSuccessThreshold: false
+      modifiers: []
+    - source: >-
+        Compendium.cof2ta_reliques_union.reliquesunion-objets.Item.C7aQ1g1h9oF4bYNc
+      indice: 2
+      label: Décharge de vie (1 PM si 0 PV)
+      chatFlavor: ''
+      img: icons/svg/d20-highlight.svg
+      type: heal
+      actionType: none
+      properties:
+        activable: true
+        temporary: false
+        noChargesUsed: false
+        visible: false
+        enabled: false
+        noManaCost: false
+      conditions:
+        - predicate: isEquipped
+      resolvers:
+        - type: heal
+          skill:
+            formula: 3d4°
+          target:
+            type: self
+            number: '0'
+            scope: all
+          additionalEffect:
+            active: false
+            applyOn: success
+            statuses: []
+            duration: '0'
+            unit: round
+          bonusDiceAdd: false
+          malusDiceAdd: false
+          dmg: {}
+          halfDmgOnSave: true
+          hasAttackSuccessThreshold: false
+      modifiers: []
+  range:
+    unit: ''
+    base: 0
+    ability: null
+    details: null
+    min: null
+    max: null
+    bonuses:
+      sheet: 0
+      effects: 0
+    value: null
+  gmNotes: "<p><strong>Cité de Glarnae'Reth :</strong> équipement de <strong>Urmdar</strong></p><p>Cette arme est très puissante et ne devrait pas tomber dans les mains d'un PJ, même s'il a appris la capacité\_@UUID[Compendium.cof2ta_reliques_union.cof2ta-objets.Item.zYE8TRXrxbJMzWfH]{Maîtrise des armes runiques}.\_</p><p>Si une personne frappe avec cette hache traditionnelle sans maîtriser les armes traditionnelles naines, il doit réussir un test de CHA Diff.25 ou tomber à 0 PV instantanément et perd tous ses DR et ses PM. S'il réussi le test de CHA, il semble brûler. il perd tous ses PM et subit 3d10 DM.</p><p>Si une personne frappe avec cette hache traditionnelle en maîtrisant les armes traditionnelles naines, il doit reussir un test de CHA Diff.20 ou il subit 1d10 DM et perd 1 DR à chaque coup porté. Si il réussi les test de CHA, il perd 1 DR ou 1d6 DM à chaque coup porté.</p>"
+  container: null
+effects: []
+flags: {}
+_stats:
+  coreVersion: '14.368'
+  systemId: co2
+  systemVersion: 2.3.12
+  createdTime: 1790978694100
+  modifiedTime: 1790980572469
+  lastModifiedBy: MdLP35I2yaa8z7GV
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+ownership:
+  default: 0
+  MdLP35I2yaa8z7GV: 3
+_id: C7aQ1g1h9oF4bYNc
+sort: 0
+_key: '!items!C7aQ1g1h9oF4bYNc'
